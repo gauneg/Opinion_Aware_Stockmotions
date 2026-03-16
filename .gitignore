@@ -84,3 +84,5 @@ venv.bak/
 numberbatch-en*
 
 .DS_Store
+
+wandb/
