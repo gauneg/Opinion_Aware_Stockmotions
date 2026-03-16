@@ -1,0 +1,14 @@
+{
+  "confusion": 0,
+  "belief": 1,
+  "depression": 2,
+  "excitement": 3,
+  "optimism": 4,
+  "disgust": 5,
+  "panic": 6,
+  "anxiety": 7,
+  "amusement": 8,
+  "surprise": 9,
+  "anger": 10,
+  "ambiguous": 11
+}
