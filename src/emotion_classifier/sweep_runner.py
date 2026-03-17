@@ -4,7 +4,7 @@ from classify_param_search import train
 sweep_config = {
     'method': 'bayes', # 'grid', 'random', or 'bayes'
     'metric': {
-        'name': 'macro_f1',
+        'name': 'max_macro_f1',
         'goal': 'maximize'   
     },
     'parameters': {
@@ -27,7 +27,7 @@ sweep_config = {
 }
 
 def main():
-    sweep_id = wandb.sweep(sweep=sweep_config, project="fin-emo-predict")
+    sweep_id = wandb.sweep(sweep=sweep_config, project="fin-emo(roberta)")
     wandb.agent(sweep_id, function=train, count=25)
 
 if __name__=='__main__':

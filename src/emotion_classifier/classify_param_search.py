@@ -11,7 +11,8 @@ from utils.evaluations import evaluate
 
 import torch
 torch.set_float32_matmul_precision('highest')
-from optimi import StableAdamW
+# from optimi import StableAdamW
+from torch.optim import AdamW
 import wandb
 
 from torch import nn
@@ -21,8 +22,8 @@ from sklearn.metrics import classification_report
 # In[2]:
 
 # model_name = 'answerdotai/ModernBERT-base'
-model_name="microsoft/deberta-v3-base"
-# model_name = 'FacebookAI/roberta-base'
+# model_name="microsoft/deberta-v3-base"
+model_name = 'FacebookAI/roberta-base'
 tokenizer = AutoTokenizer.from_pretrained(model_name)
 model = AutoModelForSequenceClassification.from_pretrained(model_name, num_labels=12)
 
@@ -56,7 +57,7 @@ train_dataset = StockemoDataset(train_datalist, tokenizer, lab2id)
 # In[ ]:
 
 def train():
-    
+    max_macro_f1 = 0
     with wandb.init() as run:
         config = wandb.config
         BS = config.batch_size
@@ -74,7 +75,7 @@ def train():
         model.to(device)
         LR = config.learning_rate
         EPOCHS = config.epochs
-        optimizer = StableAdamW(model.parameters(), lr=LR)
+        optimizer = AdamW(model.parameters(), lr=LR)
 
         # loss_fn = nn.CrossEntropyLoss()
         total_steps = len(train_dataloader) * EPOCHS
@@ -110,12 +111,14 @@ def train():
                 eval_res = evaluate(model, dev_dataloader, dev_dataset.lab2ids)
                 classres = eval_res['cls_report']
                 loss = eval_res['loss']
+                max_macro_f1 = max(max_macro_f1, classres['macro avg']['f1-score'])
 
                 wandb.log({
                     'epoch': epoch,
                     'loss': loss,
                     'acc': classres['accuracy'],
                     'macro_f1': classres['macro avg']['f1-score'],
-                    'weight_f1': classres['weighted avg']['f1-score']
+                    'weight_f1': classres['weighted avg']['f1-score'],
+                    'max_macro_f1': max_macro_f1
                 })
 
