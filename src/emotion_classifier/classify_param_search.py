@@ -36,8 +36,6 @@ if torch.backends.mps.is_available():
 
 
 # In[3]:
-
-
 with open('../../datasets/stockemotions/dev.json', 'r') as f:
     dev_datalist = json.load(f)
 
