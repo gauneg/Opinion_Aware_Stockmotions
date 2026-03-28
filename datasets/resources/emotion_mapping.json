@@ -1,5 +1,5 @@
 {"ekman": {
-    "anger": ["anger", "disapproval"],
+    "anger": ["anger"],
     "disgust": ["disgust"],
     "fear": ["anxiety", "panic"],
     "joy": ["amusement", "belief", "excitement", "optimism"],
@@ -8,7 +8,7 @@
     },
 "polarity":{
     "positive": ["amusement", "belief", "excitement", "optimism"],
-    "negative": ["anxiety", "panic", "depression", "disgust", "anger", "disapproval"],
+    "negative": ["anxiety", "panic", "depression", "disgust", "anger"],
     "ambiguous": ["ambiguous", "confusion", "surprise"]
     }
 }
