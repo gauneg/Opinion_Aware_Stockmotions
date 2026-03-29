@@ -27,7 +27,7 @@ sweep_config = {
 }
 
 def main():
-    sweep_id = wandb.sweep(sweep=sweep_config, project="fin-emo(roberta)")
+    sweep_id = wandb.sweep(sweep=sweep_config, project="fin-emo(bert)")
     wandb.agent(sweep_id, function=train, count=25)
 
 if __name__=='__main__':

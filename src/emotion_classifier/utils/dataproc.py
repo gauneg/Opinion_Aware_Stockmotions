@@ -47,6 +47,7 @@ class StockemoDataset(Dataset):
                 word_subword_map = self.get_word_subword_map(tokenized_seq)
                 self.proc_data.append({
                     **tokenized_seq,
+                    "raw_text":datapoint['processed'],
                     'emotion_str': emotion_lab,
                     'emotion': encoded_emo,
                     'word2subword': word_subword_map
@@ -67,6 +68,7 @@ def collate_fn(batch):
     emo_strs = []
     emotions = []
     word2subword_indices = []
+    raw_texts = []
 
 
     for bitems in batch:
@@ -76,11 +78,13 @@ def collate_fn(batch):
         emo_strs.append(bitems['emotion_str'])
         emotions.append(bitems['emotion'])
         word2subword_indices.append(bitems['word2subword'])
+        raw_texts.append(bitems['raw_text'])
     
     return {
         'raw_emotions': emo_strs,
         'word2subwords': word2subword_indices,
         'emotions': torch.tensor(emotions),
         'input_ids': torch.vstack(input_ids),
-        'attention_masks': torch.vstack(attn_masks)
+        'attention_masks': torch.vstack(attn_masks),
+        'raw_texts': raw_texts
     }

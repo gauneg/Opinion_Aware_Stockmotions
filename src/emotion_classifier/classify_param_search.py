@@ -23,7 +23,8 @@ from sklearn.metrics import classification_report
 
 # model_name = 'answerdotai/ModernBERT-base'
 # model_name="microsoft/deberta-v3-base"
-model_name = 'FacebookAI/roberta-base'
+# model_name = 'FacebookAI/roberta-base'
+model_name = "google-bert/bert-base-uncased"
 tokenizer = AutoTokenizer.from_pretrained(model_name)
 model = AutoModelForSequenceClassification.from_pretrained(model_name, num_labels=12)
 
