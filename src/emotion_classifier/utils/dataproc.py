@@ -51,7 +51,7 @@ class GraphProcessor:
         return {
             'vspans': vertex_spans,
             'edge_indx': torch.tensor([h_list, t_list], dtype=torch.long),
-            'edge_attr': torch.tensor(edge_attr)
+            'edge_attr': edge_attr
         }
 
 class StockemoDataset(Dataset):
@@ -95,7 +95,7 @@ class StockemoDataset(Dataset):
                                                return_tensors="pt")
                 emotion_lab = datapoint['emo_label']
                 encoded_emo = self.lab2ids[emotion_lab]
-                word_subword_map = self.get_word_subword_map(tokenized_seq)
+                # word_subword_map = self.get_word_subword_map(tokenized_seq)
                 pre_graph_text_dict, pre_graph_indx_dict = span_to_sentence_fetch(datapoint['processed'], tokenized_seq, datapoint['pred'])
                 pre_graph_dicts = []
 
@@ -106,7 +106,7 @@ class StockemoDataset(Dataset):
                     **tokenized_seq,
                     'emotion_str': emotion_lab,
                     'emotion': encoded_emo,
-                    'word2subword': word_subword_map,
+                    # 'word2subword': word_subword_map,
                     'uocs': datapoint['pred'],
                     'raw_words': datapoint['processed'],
                     'uoc_pregraphs': pre_graph_dicts

@@ -97,12 +97,17 @@ def span_to_sentence_fetch(sentence, sentence_tokenizer_op, uoc_annotations):
                 continue
             
             indices = match_span_indices(sentence, sentence_tokenizer_op, v)
+            ordered_indices = []
             if len(indices)==4:
                 l1, r1, l2, r2 = indices
-                index_dict[k] = [[l2, r2], [l1, r1]]
+                ordered_indices = [[l2, r2], [l1, r1]]
             elif len(indices) == 2:
                 l1, r1 = indices
-                index_dict[k] = [[l1, r1]]
+                ordered_indices = [[l1, r1]]
+            
+            ## filter out all -1 spans
+            index_dict[k] = [[l, r] for l, r in ordered_indices if l!=-1 and r!=-1]
+
         label_dicts.append(label_dict)
         node_index_maps.append(index_dict)
     return label_dicts, node_index_maps
