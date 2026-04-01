@@ -132,6 +132,7 @@ class GraphSizeSampler(Sampler):
         current_batch = []
         counter = 0
         for i, item in enumerate(self.dataset):
+            # print(item)
             if counter + len(item['uoc_pregraphs']) > self.max_graph:
                 batches.append(current_batch)
                 current_batch = []
@@ -140,6 +141,7 @@ class GraphSizeSampler(Sampler):
             else:
                 current_batch.append(i)
                 counter += len(item['uoc_pregraphs'])
+
         if current_batch:
             batches.append(current_batch)
         return batches
@@ -168,7 +170,7 @@ def collate_fn(batch):
         attn_masks.append(bitems['attention_mask'])
         emo_strs.append(bitems['emotion_str'])
         emotions.append(bitems['emotion'])
-        word2subword_indices.append(bitems['word2subword'])
+        # word2subword_indices.append(bitems['word2subword'])
         uocs.append(bitems['uocs'])
         sentences.append(bitems['raw_words'])
         uoc_pregraphs.append(bitems['uoc_pregraphs'])
