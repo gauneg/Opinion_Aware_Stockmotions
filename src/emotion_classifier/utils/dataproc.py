@@ -101,6 +101,14 @@ class StockemoDataset(Dataset):
 
                 for pre_graph in pre_graph_indx_dict:
                     pre_graph_dicts.append(self.graph_proc.pre_graph_proc(pre_graph))
+                
+                # if no graph was extracted we pad the results with an empty graph #all nodes are zeros
+                if len(pre_graph_dicts)==0:
+                    pre_graph_dicts.append({
+                        'vspans': [[], [], [], [], []],
+                        'edge_indx': torch.empty((2, 0), dtype=torch.long),
+                        'edge_attr':torch.empty((0, 3), dtype=torch.float)
+                    })
 
                 self.proc_data.append({
                     **tokenized_seq,
@@ -178,7 +186,7 @@ def collate_fn(batch):
     return {
         'raw_words': sentences,
         'raw_emotions': emo_strs,
-        'word2subwords': word2subword_indices,
+        # 'word2subwords': word2subword_indices,
         'emotions': torch.tensor(emotions),
         'input_ids': torch.vstack(input_ids),
         'attention_masks': torch.vstack(attn_masks),
