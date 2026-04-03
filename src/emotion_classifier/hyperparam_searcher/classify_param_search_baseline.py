@@ -63,10 +63,7 @@ def train():
         dev_dataloader = DataLoader(dev_dataset, batch_size=BS, collate_fn=collate_fn)
         test_dataloader = DataLoader(test_dataset, batch_size=BS, collate_fn=collate_fn)
         train_dataloader = DataLoader(train_dataset, batch_size=BS, collate_fn=collate_fn)
-
-
         gpu_keys = ['input_ids', 'attention_masks', 'emotions']
-
 
         # In[5]:
         # preparing optimizers
@@ -119,4 +116,3 @@ def train():
                     'weight_f1': classres['weighted avg']['f1-score'],
                     'max_macro_f1': max_macro_f1
                 })
-
