@@ -9,8 +9,6 @@ sys.path.append('../')
 
 
 # In[3]:
-
-
 ## these are outside the train for sweeping
 from models.transGAT_architecture import EmoWithOpinions
 from torch.utils.data import DataLoader
@@ -40,13 +38,7 @@ with open('../../datasets/resources/lab2id.json', 'r') as f:
 # In[4]:
 
 
-config = {
-    # 'model_name': 'FacebookAI/roberta-base',
-    'GNN_out_d_h': (256, 3), # for this to work the GNN_ATT_h * GNN_out_d = 768
-    'lr': 5e-5,
-    'BS': 8,
-    'epochs': 64
-}
+
 device = torch.device('cpu')
 if torch.cuda.is_available():
     device = torch.device('cuda')
@@ -63,14 +55,19 @@ def train():
     with wandb.init() as run:
         config = wandb.config
         BS = config.batch_size
-        EPOCHS = config.epochs
+        EPOCHS = 50
         LR = config.learning_rate
+        FUSE_TYPE = config.fuse_type
+        ALPHA_RES = config.alpha_res
         model_name = 'FacebookAI/roberta-base'
+        
         model_config = {
         'model_name': model_name,
         'n_class': 12,
         'GNN_out_d_h': config.GNN_out_d_h,
-        'embedder_d' : 768
+        'embedder_d' : 768,
+        'fuse_type': FUSE_TYPE,
+        'alpha_res': ALPHA_RES
         }
 
 
@@ -97,8 +94,6 @@ def train():
 
 
         # In[ ]:
-
-
         max_macro_f1 = -1
         for epoch in range(EPOCHS):
             epoch_loss = 0
@@ -135,4 +130,5 @@ def train():
                     'max_macro_f1': max_macro_f1
                     }
             )
+        wandb.finish()
 
