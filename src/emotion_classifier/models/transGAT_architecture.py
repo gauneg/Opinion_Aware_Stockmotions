@@ -33,7 +33,6 @@ class BiggerGatedFusion(torch.nn.Module):
         return self.out(g * x + (1-g) * y)
 
 
-
 class CrossAttention(torch.nn.Module):
     def __init__(self, d):
         # this assumes equality of embeddings
@@ -78,7 +77,7 @@ class AttnWGateFusion(torch.nn.Module):
     def __init__(self, d):
         super(AttnWGateFusion, self).__init__()
         self.attn = CrossAttentionProj(d)
-        self.fuse_gate = GatedFusion(d)
+        self.fuse_gate = BiggerGatedFusion(d)
     
     def forward(self, pool_x, graph_x):
         attn_output = self.attn(pool_x, graph_x)
@@ -90,7 +89,8 @@ choices = {
     'attn': CrossAttention,
     'cat': ConcatFusion,
     'attn_w_gate': AttnWGateFusion,
-    'proj_attn': CrossAttentionProj
+    'proj_attn': CrossAttentionProj,
+    'big_gated': BiggerGatedFusion
 }
 
 def get_fusion_layer(choice):
@@ -119,6 +119,7 @@ class EmoWithOpinions(torch.nn.Module):
         self.n_heads = configs['GNN_out_d_h'][1]
         self.n_class = configs['n_class']
         self.alpha_res = configs['alpha_res']
+        self.config_fuse_type = configs['fuse_type']
 
         self.token_embedder = AutoModel.from_pretrained(self.model_name)
         self.dropout_embed = torch.nn.Dropout(p=0.1)
@@ -126,7 +127,7 @@ class EmoWithOpinions(torch.nn.Module):
         
         #simple Fusion
         # self.feature_fusion = torch.nn.Linear(self.d * 2, self.d)
-        self.fusion = get_fusion_layer(configs['fuse_type'])(self.d)
+        self.fusion = get_fusion_layer(self.config_fuse_type)(self.d)
         self.dense_network = torch.nn.Linear(self.d, self.d)
         self.cls_layer = torch.nn.Linear(self.d, self.n_class)
         self.loss_fn = torch.nn.CrossEntropyLoss()
@@ -199,7 +200,10 @@ class EmoWithOpinions(torch.nn.Module):
         # concat_sent_graph = F.dropout(concat_sent_graph, p=0.075, training=self.training)
         # fused_features = F.gelu(self.feature_fusion(concat_sent_graph))
         fused_features = self.fusion(pooled_embed, graph_sent_pooling)
-        residual_connect = pooled_embed + self.alpha_res * fused_features
+        if self.config_fuse_type=='attn_w_gate':
+            residual_connect = fused_features
+        else:
+            residual_connect = pooled_embed + self.alpha_res * fused_features
         cls_features = self.cls_layer(residual_connect)
 
         loss = None
