@@ -16,7 +16,23 @@ class GatedFusion(torch.nn.Module):
         z = torch.cat([x, y], dim=-1)
         g = F.sigmoid(self.gate(z))
         return g * x + (1-g) * y
+
+class BiggerGatedFusion(torch.nn.Module):
+    def __init__(self, d):
+        super(BiggerGatedFusion, self).__init__()
+        self.gate = torch.nn.Sequential(
+                        torch.nn.Linear(2*d, d),
+                        torch.nn.ReLU(),
+                        torch.nn.Linear(d, d)
+                    )
+        self.out = torch.nn.Linear(d, d)
     
+    def forward(self, x, y):
+        z = torch.cat([x, y], dim=-1)
+        g = F.sigmoid(self.gate(z))
+        return self.out(g * x + (1-g) * y)
+
+
 
 class CrossAttention(torch.nn.Module):
     def __init__(self, d):
@@ -25,25 +41,27 @@ class CrossAttention(torch.nn.Module):
     def forward(self, x, y): #K=textSeq, Q= gSeq
         K = x
         Q = y
-        V = y
-        attn = torch.softmax(Q @ K.T / (x.size(-1) ** 0.5), dim=-1)
+        V = x
+        attn = torch.softmax(Q @ K.transpose(-2, -1)  / (x.size(-1) ** 0.5), dim=-1)
         out = attn @ V
         return out
 
 class CrossAttentionProj(torch.nn.Module):
     def __init__(self, d):
-        # this assumes equality of embeddings
+        super().__init__()
         self.proj_k = torch.nn.Linear(d, d)
         self.proj_q = torch.nn.Linear(d, d)
         self.proj_v = torch.nn.Linear(d, d)
-        super(CrossAttention, self).__init__()
-    def forward(self, x, y): #K=textSeq, Q= gSeq
-        K = self.proj_k(x)
-        Q = self.proj_q(y)
-        V = self.proj_v(y)
-        attn = torch.softmax(Q @ K.T / (x.size(-1) ** 0.5), dim=-1)
+        self.out_proj = torch.nn.Linear(d, d)
+
+    def forward(self, x, y):  # y attends to x
+        K = self.proj_k(x)     # source
+        Q = self.proj_q(y)     # target
+        V = self.proj_v(x)     # source
+
+        attn = torch.softmax(Q @ K.transpose(-2, -1) / (Q.size(-1) ** 0.5), dim=-1)
         out = attn @ V
-        return out
+        return self.out_proj(out)
 
 class ConcatFusion(torch.nn.Module):
     def __init__(self, d):
@@ -81,7 +99,6 @@ def get_fusion_layer(choice):
 
 
 class EmoWithOpinions(torch.nn.Module):
-
     """
     sample config:
     config = {
@@ -189,3 +206,15 @@ class EmoWithOpinions(torch.nn.Module):
         if labels is not None:
             loss = self.loss_fn(cls_features, labels)
         return cls_features, loss
+    
+
+
+        """Final Parameters:
+        Attn Fusion:
+            attention-type: proj_attn, GAT-Heads: (4), GAT-d: (192), BS: 64, Rec-factor: 0.75, LR: 1.882e-5
+            attention-type: proj_attn, GAT-Heads: (3), GAT-d: (256), BS: 32, Rec-factor: 0.75, LR: 0.000005223730072409                    
+            attention-type: attn, GAT-Heads: (4), GAT-d: (192), BS: 32/16, Rec-factor: 1, LR: 0.0000073918931354345/ 0.00000970137868704232                                        
+        
+        Gated Fusion:(it also needs 2 variants)
+            GAT-Heads: (3), GAT-d: (256), BS: 32, Rec-factor: 1, LR: 0.00000312233861859199          
+        """

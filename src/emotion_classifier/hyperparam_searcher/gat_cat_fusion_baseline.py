@@ -37,14 +37,11 @@ with open('../../datasets/resources/lab2id.json', 'r') as f:
 
 # In[4]:
 
-
-
 device = torch.device('cpu')
 if torch.cuda.is_available():
     device = torch.device('cuda')
 if torch.backends.mps.is_available():
     device = torch.device('mps')
-
 
 
 
