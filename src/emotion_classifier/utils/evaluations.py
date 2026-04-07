@@ -33,9 +33,12 @@ def evaluate(model_eval, dataloader, lab2ids, type=None):
             
             if y_preds is None:
                 raise ValueError("No Predictions")
-            for ypred, ygold in zip(y_preds, batch['emotions'].tolist()):
-                preds.append(id2labs[ypred])
-                golds.append(id2labs[ygold])
+            for ti, ypred, ygold in zip(batch['raw_words'], y_preds, batch['emotions'].tolist()):
+                pred_name = id2labs[ypred]
+                gold_name = id2labs[ygold]
+                preds.append(pred_name)
+                golds.append(gold_name)
+                records.append({'sent': ti, 'pred': pred_name, 'gold': gold_name})
             progress.update(evaltask, advance=1)
         
     return {
@@ -43,6 +46,42 @@ def evaluate(model_eval, dataloader, lab2ids, type=None):
         'loss': total_loss/len(dataloader),
         'results': records
     }
+
+def evaluate_base(model_eval, dataloader, lab2ids):
+    preds = []
+    golds = []
+    records = []
+    id2labs = {v: k for k,v in lab2ids.items()}
+    model_eval.eval()
+    device = model_eval.device
+    gpu_keys = ['input_ids', 'attention_masks', 'emotions']
+    total_loss = 0.0
+    with torch.no_grad(), Progress() as progress:
+        evaltask = progress.add_task("evaluation", total=len(dataloader))
+        for batch in dataloader:
+            
+            for key in gpu_keys:
+                batch[key] = batch[key].to(device)
+            y_outputs = model_eval(input_ids=batch['input_ids'], 
+                                   attention_mask=batch['attention_masks'], labels=batch['emotions'])
+            y_preds = y_outputs.logits.argmax(dim=-1).tolist()
+            total_loss += y_outputs.loss.item()
+            
+
+            for ti, ypred, ygold in zip(batch['raw_words'], y_preds, batch['emotions'].tolist()):
+                pred_name = id2labs[ypred]
+                gold_name = id2labs[ygold]
+                preds.append(pred_name)
+                golds.append(gold_name)
+                records.append({'sent': ti, 'pred': pred_name, 'gold': gold_name})
+            progress.update(evaltask, advance=1)
+        
+    return {
+        'cls_report': classification_report(golds, preds, zero_division=0, output_dict=True),
+        'loss': total_loss/len(dataloader),
+        'results': records
+    }
+
 
 if __name__ == "__main__":
     device = torch.device('cpu')

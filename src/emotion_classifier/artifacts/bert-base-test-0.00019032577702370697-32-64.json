@@ -1,0 +1,4982 @@
+[
+  {
+    "sent": "Alibaba puts on this on every bounce  [relieved face]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing That's right keep coming down. We know the pops are all cap. Keep coming, keep coming..$150  [bullseye] ",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla TFW robinhood traders become bag holders  [sleepy face]",
+    "pred": "excitement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Amazon I want to buy CALLS for next week but this Iran issued are not over ... [cowboy hat face]  [beer mug]  [face screaming in fear]",
+    "pred": "panic",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing Hotter than a Fox in a forest Fire [red exclamation mark]    [fox]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla would love to see another 20% down day [exploding head]",
+    "pred": "disgust",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla bulls like fffff outta here  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla \nBear  [bear]  STFU ... ITS green TUES BIAAATCCHHH\nLMAO\n$$$$",
+    "pred": "anger",
+    "gold": "belief"
+  },
+  {
+    "sent": "Microsoft some shenanigans going today [face with tears of joy]    [man shrugging medium light skin tone] . Hurry and buy",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla different scenarios with probability and price targets..\n\nSo no other company could be a clearer buy...no space for two meanings [collision]    [bullet train]   \n\nPowertrain so comming...",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla I\u2019ve fallen in love all over again  [rocket]  [rolling on the floor laughing]  [flexed biceps medium light skin tone]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing Wake the F up BOEING!!  [folded hands medium dark skin tone]   [airplane]   [rocket]   [full moon]   [dollar banknote]  GO  [backhand index pointing up medium dark skin tone]   [face with tears of joy]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Carnival I have puts and I'm stay putting till $14. Glad I switched positions when did. Massive jumps in covid causing fear to run wild in the markets.  [grimacing face]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla WOW we are going back to 2000 SP ..let's Go MF  [rocket]     [oncoming automobile]",
+    "pred": "excitement",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla tsla only go up. Valuation should be 3 trillions.  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple tanking at EOD bull trap  [beaming face with smiling eyes]  $109",
+    "pred": "excitement",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla if ur a bear u just lost mate.  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla sold 20,000 more cars then expected, an increase of 10 million dollars, yet market cap went up 100 billion lmfao!! Ok  [thumbs up]  [rolling on the floor laughing]  sell this overhyped trash",
+    "pred": "amusement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla added one lotto call January 2021 $500 strike looking to double this month  [crossed fingers light skin tone]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "NVIDIA $263 is when you load up the puts  [thumbs up]",
+    "pred": "optimism",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple not allowed to go up [oncoming fist]",
+    "pred": "disgust",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Starbucks TPO alot of volume at 91.74, thats after a strong run up... [thinking face] ",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Boeing sell now buy back at a new low coming July very bad earnings   [bear]",
+    "pred": "depression",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Covered at $770.00 looking for re-entry. Perhaps $780.00?  [bullseye]  [victory hand]  [man student]  [smiling face with smiling eyes]",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Pfizer y'all know the vibes PFE  [rocket]   [wine glass]   sip a glass of wine with me  [hundred points]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Amazon ahhh the old amazon bleed, gotta love it  [drop of blood] ",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple Prema Bull trap PM\n [folded hands]  LOOK OUT SUCKAS",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla I heard Tesla is an energy company. Go look at energy company valuations..  [man facepalming]",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Boeing wait til the robinhooders buy in tomorrow. Ka-Ching [money mouth face]",
+    "pred": "excitement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla 500 tomorrow  [clown face]  500 at battery day! 500 next year, wait another year after that  [rolling on the floor laughing] ",
+    "pred": "excitement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Carnival $25 next week! Mark this post  [flexed biceps]  [chart increasing]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla get ready to make an appointment to get in line for your appointment to fix issues Tesla owners  [flushed face]",
+    "pred": "panic",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Airbnb how are you my fellow bag holders ? [smiling face with sunglasses]   so who bought at $165??",
+    "pred": "amusement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla Is S&P global an American company or Russian company? They don\u2019t like American cars n they never want the best American automaker to include into S&P. WTF is going on?  [face with steam from nose]  [face with monocle]  [thinking face]",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Apple I see my advice on those August 21/ calls was I right or was I right ? YOLO THE HELL OUT that play right  [fire]",
+    "pred": "anger",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla get that money out before it\u2019s too late  [face with head bandage]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla its time to head 1,200$  [rocket]    [smiling face with sunglasses] ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla - Tesla has a solid support at $150.  [fire]",
+    "pred": "belief",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla I'm in for a hopeful pop this week, yes I said hope it's a lotto play let's see what happens  [money mouth face] ",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Pfizer Anyone else YOLO with $55 Nov 20 calls?  [face with tears of joy]",
+    "pred": "confusion",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla get your Captn Smith Hats Ready!  [ice]  Dead Ahead! This thing loses $1,500 again today, and its going down $100 more easy!",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing Red in one biggest market rally in history !! [smirking face]",
+    "pred": "surprise",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla the rally is gonna be unstoppable bye bears we are taking off fasten your seatbelt [face with tears of joy]",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla staying green despite market sell off  [thumbs up]  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla doubled my put money today. Starting my weekend early, watching from the sidelines. Im guessing it\u2019ll trade around 700 til power hour  [man shrugging light skin tone] ",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Apple it never stops!!! [rocket]    not too late to hop on the money train",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Carnival Opened short position here @16.60, sink this cruise  [ship] ",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla  [rolling on the floor laughing] low volumes it is already recovering, was also a red day on Monday in Frankfurt hahaha",
+    "pred": "depression",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Airbnb \u201csugar daddy puts.\u201d Don\u2019t mind me, I\u2019m just feeding the trolls.  [smiling face with smiling eyes] ",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Chupan mis huevos osos in\u00fatiles ahaha [cowboy hat face]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla every time you stay in area for too long you get uncomfortable and leave  [woozy face]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla took my gains and now betting it will go down with Q2 numbers. making money both ways [chart decreasing]  [money mouth face]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Pfizer it\u2019s like the pill!!! It takes a while to get up there !!   [rocket]  [clapping hands medium light skin tone]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple I bought 150 more at $115.42!  Thank you for those cheap shares!!  [flexed biceps]   [dollar banknote]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Bears are Smokeeeed,\nCurrently Running a rate of 550000 something and Expecting another 250000... [rocket]    ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple 160 calls for Sept 18 come on Apple make me rich [money bag]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla strong strong strong!!!! Let\u2019s push it $650!!! Wow can\u2019t wait for tomorrow bulls  [wrapped gift]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Biden is screwed.  Emails came out about him and Hunter today!  Trump Train is coming through! Economy is going to  [rocket]     :U.S._Outlying_Islands::U.S._Outlying_Islands::U.S._Outlying_Islands::U.S._Outlying_Islands:",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Visa Quick! Too much good news! Mention the corona virus!  [nauseated face]  [bear]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple $505 looking good for another 1,000 come on y\u2019all let\u2019s make another push  [flexed biceps]         ",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Not holding this over the weekend!!!Lets cover and  head for the hills my fellow  [bear]  will live to fight another day  [crying face]",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla and we rise again!! Foolish Bears buying these PUTS will never learn! [rocket]  [full moon]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla signs can\u2019t get clearer than this dont sell bulls we going to mars  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing Why did I believe that story that Boeing was going to be a $5 stock after the government took a stake in the company when it was $90 a share last week\n________________ #LineUp  [face with medical mask]  [water pistol] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Berkshire Hathaway hope everything turns out ok  [pensive face]",
+    "pred": "depression",
+    "gold": "depression"
+  },
+  {
+    "sent": "Pfizer FDA working for approval  [rocket]    [United States]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla I think we ready for that $510 ride Tesla. Yes we are ready. We got our seatbelts on  [face with tears of joy]   [fire]    [rocket]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla I sold my puts earlier sucks [smiling face with sunglasses]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Corona virus is not a joke guy's\nget out of the market, before you lose all your money  [red triangle pointed down]  [prohibited]  [trade mark] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "United Parcel Service still looking for $200 $4.50 dividends eoy  goal , but I\u2019ll never sell anyway .. [check mark button]   ",
+    "pred": "belief",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Disney nooooo I woke up 30 mins late and missed a better shorting price  [pensive face]",
+    "pred": "depression",
+    "gold": "depression"
+  },
+  {
+    "sent": "Tesla sold my put too early  [woozy face]  [face with tears of joy]  how much longer will this drop lol",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Coca-Cola  Another wave of the rona, it's a wrap!!  [face with tears of joy]  [rolling on the floor laughing]  ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Disney Ohhhh man. These 5/15 $80 Puts are about to be straight money [face with hand over mouth]  [money mouth face]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple You guys crack me up  [rolling on the floor laughing]  !!!   Gap fill down to 106.25.  Let's close it up.",
+    "pred": "excitement",
+    "gold": "anger"
+  },
+  {
+    "sent": "Amazon when does this get back to triple digits where it belongs?  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Boeing Green open tomorrow, BA will close red. Flat open tomorrow BA will be red. Red open tomorrow, BA will be super red. Either ways Red coming to a BA near you soon!  [flushed face] ",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple I\u2019ll give you one guess as to what stock is rippin the markets futes  [face with tears of joy]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple Let\u2019s all companies bring all their production back home to the US they still can make money and make our US economy stronger and give people jobs here , let\u2019s make it here in America  [check mark button]    [Liberia]   ",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Everyone rn who was expecting TSLA to skyrocket to Venus  [slightly frowning face]  It will recover tho  [man shrugging]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Disney gambling doesn\u2019t make you a gambler.\nBuying calls when this is at 101.80 already up 1.3% makes you a gambler.  [man shrugging light skin tone] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Facebook pretty sure this is going to sink with everything else  [face with rolling eyes]  market sucks right now",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Carnival  \nMan a lot of nervous Shorts.  All I hear is  [face vomiting]   over and over again . You guys need new material.",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Exxon Mobil buy at 20 post dividend cut in half.  \n \nstill got plenty of room to drop.  \n \nwhat is the say? \u201cStill has several shows to drop\u201d.  [face with tears of joy]  [clown face] ",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla bears waiting for this to go to 300, you will wait forever!  [clown face] ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Are we there yet ?  [winking face]  [smirking face]",
+    "pred": "ambiguous",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple \n\nApple is slowly cutting into all the bears  [face with tears of joy] ",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla Yup, she\u2019s flying straight up... no more warnings of production hell, no more pedo guy distractions, no more blunts...  obvious short...   [zany face] ",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing beaten down $340 stock, will come back up soon  [victory hand medium light skin tone] ",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla wahooo after market doesn\u2019t look good. But that can change tomorrow let\u2019s see what futures say  [upside down face]",
+    "pred": "confusion",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla I feel bad for the bulls [face with tears of joy]   blood bath soon",
+    "pred": "ambiguous",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla Desperate silly bears [rolling on the floor laughing]   lol \u201cyou guys only gained 30 pts instead of 50! It\u2019s going down! \u201c",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla A huge drop after the break... it\u2019s boiling  [hot face]",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "McDonald's what happened to all the 220 a share peoples lol  [face with tears of joy]",
+    "pred": "optimism",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing shorts are done $200 plus soon \nTrump says he would back plan helping airline industry [check mark button]      ",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla remember wat I said last night. We could see a  [chart decreasing]  which will lead to a  [chart increasing]  by the end of the day",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Alibaba check for a bounce around $259  [money bag]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple just a matter of time  [chart decreasing]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla curious to see what happens when everyone\u2019s stop loss triggers in a domino affect  [eyes]",
+    "pred": "anxiety",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Disney hope it doesn\u2019t drop down too much tomorrow so I can load up on outs easy money [folded hands medium light skin tone]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla   [fire]  closed out 15k in profit!Happy New Year  [confetti ball]  can\u2019t wait to buy back in on the dips  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla don\u2019t dream  [person in bed]  too much bears  [bear]  $5 :UP!_button: and down all day [face with tears of joy]   get out as fast as you can  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Is it possible run to  1 share Tesla =  1 ounce  Gold before split?  [beaming face with smiling eyes]  [crossed fingers] GL for us",
+    "pred": "confusion",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Alibaba still holding my 2/21 calls from pre er [weary face]",
+    "pred": "depression",
+    "gold": "depression"
+  },
+  {
+    "sent": "Visa lol so why is anyone bullish on this with the possibility of hyper inflation coming? Trump prints money, people pay off thier credit cards and visa makes no money [sad but relieved face] ",
+    "pred": "depression",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Imagine Elon says something magical?  [pleading face]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple Ah so the trick to this \u201cinvesting thing\u201d is just to let your money sit... who knew?!?!  [zany face]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Alibaba short squeeze Monday baby thanks to liquidity injections  [face with tears of joy]  [rolling on the floor laughing]",
+    "pred": "amusement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla should have hold my puts overnight  [man facepalming]",
+    "pred": "depression",
+    "gold": "depression"
+  },
+  {
+    "sent": "Tesla Get ready for... Short Squeeeeze.  [slightly smiling face]",
+    "pred": "disgust",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing consolidating gains for the next leg up  [thinking face]  [winking face]",
+    "pred": "optimism",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla MAKE TESLA GREAT AGAIN! BOUNCE BACK BITCH  [face with tears of joy]",
+    "pred": "ambiguous",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing Cramer Boing planning on $30 billion offering holy shit [exploding head]",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla After ER then battery date in Mar/Apr will send this to 700 [flexed biceps]  [red heart]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple laugh now cry later you bears,Back to hibernation you go  [victory hand]  [yawning face]  [bear] ",
+    "pred": "excitement",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Walmart this is an evil stock  [smiling face with horns]",
+    "pred": "anger",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Microsoft let it drop again tomorrow. Gap on daily looking to get filled.  [smiling face with horns]  [sweat droplets]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla 1600 today ??  [eyes]   what y\u2019all think ????? 1750 by ending of Friday ?",
+    "pred": "surprise",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Apple Bought a call expiring march 6 making 100% on my money but cannot sell because of Robinhood so it has been a great day so far  [face with rolling eyes]",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla what did Elon said .... its fukkn a  [rocket]      ......",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Microsoft omg this can\u2019t get past 230  [face with symbols on mouth]",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla  [beaming face with smiling eyes]  Thanks TSLA bulls! FYI (I\u2019m a bull just not here) When is this going to 300?\n\nBeen waiting to make a Millie here off shorting and puts.",
+    "pred": "ambiguous",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing adjusting price  [bullseye]  to $250 then $300+ by end of year 2020.",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla And the money machine keeps printing  [face with thermometer]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Carnival was a little late and now I\u2019m chasing it. Any chance of a sell off today so a sweet boy like me can catch a dip?!  [man raising hand]",
+    "pred": "optimism",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Facebook  took a little profits around $298 and buying the dips for next week  [collision]  [fire]",
+    "pred": "disgust",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple Nomore uptrend , multi month slow bleed  [drop of blood] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing is red your favorite color bulls  [rolling on the floor laughing]",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple Woooooohooo! Sexy swing from 263.. easy to makey money in this market..  [grinning face with big eyes]  [winking face]",
+    "pred": "amusement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Microsoft 7 minutes to hit 212!  [rocket]    gonna be such a great Pre Market!  215-218 tomorrow! Has gained 3/4 dollars at the least every day! Lets get that tesla money!",
+    "pred": "surprise",
+    "gold": "belief"
+  },
+  {
+    "sent": "Disney when is the shorts squeeze is what I wanna know  [locomotive]       [money bag]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Carnival All these bulls \u201cBUYING BACK IN TODAY\u201d  [face with tears of joy]  \n\nThis has farther downside before we see any swing. \n\nPuts are what you should have bought.  [money bag] ",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Carnival just waiting for some real bad news that will make this drop 5-10% so I can cash in  [nerd face]",
+    "pred": "amusement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "NVIDIA ..all weak hands that sold before ER will be coming back in  [check mark button] \n\n $550 ... sooner than later  ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple   [money bag]  [clinking beer mugs]  looking GOOD  [United States]  Christmas in October  [winking face]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla  [rolling on the floor laughing]    Bulls r SCREWED!!! TSLA downgraded to $60 to $80 price target!!! Told u noone is buying at these insane LEVELS! You'll be lucky if this doesnt gap down 20% tomorrow morning!",
+    "pred": "disgust",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Alibaba maybe this week down next week up?  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Microsoft 25th anniversary of Windows 95  [red heart]",
+    "pred": "surprise",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Carnival this is going to drop huge huge today Falling knife!!  [grinning face with big eyes]",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Disney to easy for this one. Do people not know that after this Saturday Disneyland will be closed for 2 weeks.  [thinking face]",
+    "pred": "confusion",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla wonder how many people gon a cry for SEC when this hits $400 EOD tomorrow  [rolling on the floor laughing]  [victory hand]",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Carnival $23 calls for .79 you know what to do  [partying face]",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla it's that time of year again  [chart increasing]  $69,420  [rocket] . Q3 '19 anniversary launch",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla $2500 this week or I eat my socks  [socks]",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla Buy and hold. Simple logic.  [zany face]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Bank of America Corporation what\u2019s a day sold my puts this morning made 40% and bought calls right after up 80% on those [drooling face] . 120% day gain Looking for continuation up tmro. Hey I\u2019m biased like everyone else. I\u2019m bullish now.",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla not even excited....dont know why [yawning face]  Bring me ER results",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Alibaba for me is a long term hold but this reallly hurts knowing I coulda put my money in almost anything and it would be up  [face with symbols on mouth] \n\nLong term well all be fine but sucks to wait lol",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla shorts profit taking on Friday before next leg down and see how all bull roaches came out to celebrate $1000 run again  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Boeing $23 billion contract sealed! Lets go  [rocket]",
+    "pred": "optimism",
+    "gold": "belief"
+  },
+  {
+    "sent": "Apple Hey  [bear] , 125 is on the table.  [chart increasing]  [fire]  [face with tongue]  [United States] ",
+    "pred": "excitement",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Pfizer yesterday market cap was $212 billion, today's it's $219 billion and the stock price hardly moved $1.5 , for this to reach 50 0r 60 as you all saying , how much money should flow in...  [face with rolling eyes] , But still a believer in this  [person tipping hand] ",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Microsoft Soooo this was up $5 and dropped... Why?  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Amazon if people would just listen to me they probably would have been rich already just buying calls on this horse  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla  excuse my last post I\u2019m still waking up . We break $680 we go to $660. We break $660 look out below  [beaming face with smiling eyes]",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla if this drops below 400... look out below  [eyes]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Disney bulls think coronavirus problem has been solved every time it hits a lower high.\n97 would have been considered a disaster just a week ago  [man shrugging light skin tone] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla Whoa, Elon just tweeted that under ground tunnels for autonomous driving are almost finished under Las Vegas!  [exploding head]  [rocket] ",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Disney more debt fewer people in parks= up?? [face with tears of joy]",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Netflix good morning  [sun with face]  everyone. Happy trading",
+    "pred": "excitement",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing Almost at 100% profit on my shares!!!  [beaming face with smiling eyes]   [thumbs up]  [chart increasing]",
+    "pred": "amusement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Google jumped 20pts on me !  [weary face]",
+    "pred": "depression",
+    "gold": "depression"
+  },
+  {
+    "sent": "Boeing damn, I wish there was no such thing as deadlines at my job also, I'd just prolong everything forever and never actually get anything done..... And still get paid and take my vacations. Maybe I should go into politics  [man shrugging medium light skin tone]  [man facepalming]  [rocket] ",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla keep watching bears - YOU CANNOT WIN ON THIS BAD BOY  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Exxon Mobil Bulls are actually going to be surprised when it drops like a brick  [woman facepalming]",
+    "pred": "surprise",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla see y\u2019all post market great day bulls  [partying face]",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla Can\u2019t believe everything you read.  Question is who paid of consumer reports [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Apple It\u2018s over for you bears this time for reals! This kitty\u2018s going to eat Fancy Feast tonight! Calls Locked & Loaded!  [smiling cat with heart eyes]  [money bag]  [thumbs up light skin tone]  [red apple]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla future is green again  [man shrugging]  still bearish",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Nike oh man how much are these calls going to be worth tomorrow  [grimacing face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Exxon Mobil lol, they lay off many workers here in the states, but they\u2019re constructing a $10 billion facility in China, way to go XOM  [skull and crossbones] ",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple I gave a fair warning with good reasoning.  seen that coming  [man shrugging]  [see no evil monkey]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing it\u2019s not gonna go up much if it was going down before the day started  [man shrugging medium skin tone]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Home Depot they say this pullback is healthy, so hold on to your hats! [thinking face] ",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla PEOPLE! For the love of God!  [stop sign]  buying $600 calls for a week from now!",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing bears told me China Is down 5% [face with monocle]  [grinning face with sweat]",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Disney big holders selling off.   You Bulls need to buy these.   [zany face]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple sell off friday  [backhand index pointing down]  104 EOD [red apple]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Carnival Earnings thursday pre market :)    \" earnings\" lol  [grinning squinting face] ",
+    "pred": "optimism",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Amazon who else is holding onto puts? Or am i a lone wolf?  [grinning face with sweat]",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "NVIDIA beat all top to bottom, but down cause Biden shutdown and lock down.  Get it,  you vote then what you get.  No cried  [crying face]   [loudly crying face] .  Buy dips and Trump trade intact.",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing Of course there were technical problems behind this crash, just like the other two! How many more planes have to crash before this company gets banned for good?  [angry face] ",
+    "pred": "panic",
+    "gold": "anger"
+  },
+  {
+    "sent": "Amazon are we going higher or are we going higher  [chart increasing]  [man surfing]  [money mouth face]  [star struck]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Disney federal travel ban after hours??? [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Apple Congrats, Bears. Celebrating this weekend.  [partying face] ",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla Ran up $80 after hours when they beat delivery reports. If they exceeded deliveries..they\u2019re probably gonna beat earnings next week. \n\nThis stock is  [fire]   ",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla is this going to 2100 for a split at 420????  [rolling on the floor laughing]  [face with monocle]",
+    "pred": "disgust",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla here comes the pop  [rocket]   ...",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Ah yes. A nice and slow selloff for the greedy bulls. This way they won\u2019t panic and sell at reasonable prices. It will make the pain all that much worse once selling accelerates   [smiling face with horns]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Netflix many are confused as to why this is happening, broke huge resistance and was trading in this channel for a while next Price Target 572  [bullseye] ",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla we blowing up boys! Let\u2019s get this BAG  [money bag]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple last day to buy Apple before the split. Enjoy the party!  [red apple]  [call me hand light skin tone]",
+    "pred": "amusement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla tesla cooking books? stay tuned to find out, on the next episode of dragon ball z  [comet] ",
+    "pred": "belief",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Time after time again i mentioned ELON IS GOD [double exclamation mark]        [face with crossed out eyes]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Visa weinstein sentence to 23 years prison ...   Dow drops 1000 points    [face with tears of joy] .      Let\u2019s get back up !",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla : \u201cOops, I did it again\nI played with your heart, got lost in the game\nOh baby, baby\u201d  [musical score]   [musical notes]   [musical note] ",
+    "pred": "excitement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Shorts get a reaming again today.  [face with tears of joy]  [middle finger medium light skin tone]",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla all I see the green  [candle]",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla  Bears, honestly, does this stock price make me look fat???   [face with tears of joy] ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple 510 today  [rocket]    [money mouth face]    try to get in on the morning dip if there is one",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Netflix 500 coming.. And rightly so..  [chart increasing with yen]  [money with wings]  [shushing face]  [dollar banknote]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla I see a lot of 420 should I light a blunt before market opens  [face with tears of joy]  [rocket]  [flexed biceps]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla musk is swing trading here  [rolling on the floor laughing] . Suddenly the news will come his account was hacked and this will go up and he will win both ways .. lol manipulation at its best",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla  I remember Toyota trying to get electric hybrids off the ground 20 years + ago. No one executes like TSLA. Earnings rocket  while costs level out  [trophy]  TSLA\u2018s learning rate is insane. Bulls win over and over. Hold on, no regrets.",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla who bought long term puts at 600 sp? I did!!  [winking face]  [face with thermometer]",
+    "pred": "excitement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple look how bullish this stock setup is...oh wait that\u2019s Apple\u2019s VIX ticker  [grimacing face]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Netflix How many bears gonna wake red from the gap up thats gonna happen.. [rolling on the floor laughing]",
+    "pred": "belief",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla Bulls!!!. You're worrying the Bears constantly and making them go defensive heavily with their posts. Be nice to them. [face with tears of joy]",
+    "pred": "anxiety",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla LETS SHOW ALL THE\n DOUBTERS!! [check mark button] ",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla wow no sellers ? Lol that\u2019s crazy  [check mark button]",
+    "pred": "anxiety",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla what a surprise. sell the news  [face with tears of joy]",
+    "pred": "surprise",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Microsoft I wouldn\u2019t recommend being long here, it will hurt much more than a pie in the face ... [ogre] ",
+    "pred": "ambiguous",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla Not jumping back in at the top range. Will jump in after the split settles down and consolidates for a few months. GLTA  [gem stone]  [money with wings]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing only company that held it up as long as it did today.  Imagine tomorrow. [man shrugging medium skin tone]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla anyone believes it\u2019ll hit 496$ today ?? [raised back of hand medium light skin tone]",
+    "pred": "anger",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla welcome to 700$ today buy some popcorns  [lollipop]",
+    "pred": "disgust",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing In puts for next week.  [game die]",
+    "pred": "panic",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple we need $463-464 for 2 Trillion market cap.\nLet's do it today only  [rocket]     [bottle with popping cork]   [face with hand over mouth]  ",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla I\u2019m thinking high $500s- low $600s and then back to the moon  [full moon face]  again  [gem stone]  [money bag]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla bears got faked out lol. Reminds me of the days when TSLA kept rallying on good news  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple Lmao will Apple be a $50 stock soon? [face with tears of joy]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Carnival oh yea! Let's get another 10% day tomorrow  [money mouth face]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla 4 times the market cap of Ford and GM combined.   [grinning squinting face]",
+    "pred": "surprise",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple there\u2019s your calls. Enjoy the  [drop of blood]",
+    "pred": "amusement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla down 6$ afterhours right now  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla \n\n [bear]    see Silver Lining to hang on to...only to realize that was a trap!  [flushed face]  [winking face]  [face with raised eyebrow] ",
+    "pred": "panic",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple tide has turned, bulls morphed into bears  [bear] .. hence begetting mores bears BTFD season is ova.. for now",
+    "pred": "panic",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Microsoft bulls just sound like they\u2019re hoping  [face with tears of joy]  good luck scrubs",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Amazon lmao I buy a put and I loss 600 lmao  [face with tears of joy]",
+    "pred": "depression",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla hope you guys seen the charts I\u2019ve been posting all week! Breakout was super obvious [smiling face with sunglasses]  [smirking face]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Disney they're selling rallies. Price is going up, money is coming out.  [shushing face] ",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Carnival what happened to ship lives matter  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Apple also added some 300-310 calls for this week on small account  [gem stone]  [shushing face]",
+    "pred": "optimism",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Apple are we gonna see another forward split next year because it feels we are going to the moon  [beaming face with smiling eyes]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Netflix I mean \u201cQueens Gambit\u201d was ok but not good enough to raise prices for  [face with tears of joy]",
+    "pred": "confusion",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla I just made 500k in 1 month  [weary cat]",
+    "pred": "depression",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Going to load my boat in the 600s.  Come to daddy  [beaming face with smiling eyes]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple that feeling when your in 100% puts and market is selling off  [sweat droplets]",
+    "pred": "optimism",
+    "gold": "belief"
+  },
+  {
+    "sent": "Apple lolol  [clown face]  you bears be out here lookin like clowns talkin about switching teams why don\u2019t you double down on thos puts there more then half off",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla back on the road to 2kville 6days of driving see ya soon  [smiling face with sunglasses]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Carnival falling...classic profit taking from day trader  [rolling on the floor laughing]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Airbnb who else is nervous about how this is going to play out today  [tired face]",
+    "pred": "depression",
+    "gold": "panic"
+  },
+  {
+    "sent": "Alibaba Trading at 75 dollars discount at least  [dollar banknote]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Boeing if future green before the bells  [bell]  \nWe will see Green Day tomorrow \n$300 call doesn\u2019t sound too bad after all",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla  Even when factory reopens who will be buying Lyxury EV with 40K in the middle of health crisis.  [slightly smiling face]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple who caught the double bottom and bought calls?  [money bag]    [smiling face with sunglasses]  [sleeping face]   Nice Trade",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing  green on the day nice enjoy the weekend and bulls  see you Monday on the moon  [full moon face]   [crescent moon]  !!!!!",
+    "pred": "amusement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Boeing I see a cup and handle on the 30 min.  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla \n\nThis is the fakest pump I\u2019ve ever seen in my life!!!  [rolling on the floor laughing] ",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Disney DIE MICKEY MOUSE DIE YOU MOTHERF*CKER.... HAVE THIS PUT TILL JAN 2021... READY TO BANK! [money bag]    [flexed biceps]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple someone\u2019s either selling the pops and unloading a huge position last couple days or a whale short is hammering the price action  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla see you all sub 100.  [face with tears of joy]  Elon just give me part of the billions you took from shareholders.",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla listen all i want is elon to tweet got the invite to go  [strawberry]  picking",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Boeing what happen ? Anybody exited on time ?  [face with tears of joy]",
+    "pred": "ambiguous",
+    "gold": "depression"
+  },
+  {
+    "sent": "Tesla bulls when the realise that shares don\u2019t go up for ever and they turn from traders into loooong term investors... [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple Buying the Fear Today [sign of the horns]  [money mouth face]  !!!",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing Strong  [flexed biceps]  close come on sept.",
+    "pred": "optimism",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla when I walk around seeing Teslas driving past me, I feel so good when I ride my bicycle to the unemployment office.  [office building]  [bicycle] ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla bears last chance to run for cover  [cowboy hat face]",
+    "pred": "excitement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla if you\u2019re a new investor here, just listen and sell!!! You\u2019re gonna lose all your hard earned money easily  [exploding head] ",
+    "pred": "disgust",
+    "gold": "anger"
+  },
+  {
+    "sent": "Facebook So up $12 single day PRE earnings and y\u2019all still expecting a pop?  [woozy face]  [face with tears of joy]   [lying face]",
+    "pred": "anger",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Bears  [bear]  getting destroyed as usual! They are saying WTF?",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla  Asia stocks going down, down, down.  [drop of blood]       [person taking bath] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla  I somehow don`t believe in this Bullmarket  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla Sounds like they need help getting shares for the s and p!!!   [money mouth face]",
+    "pred": "belief",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple the sqUeeze , yes with big U bear\n\n [money bag] ",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla where all the bulls at now  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple Did you guys saw that monster candle earlier??  [rocket]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple $124  is going be to new resistance  [bear]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla Still hate you for that stunt you pulled Elon, my stimulus check is never coming back asshole.. [rolling on the floor laughing] ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla \n\nNo production anywhere\nNo sales anywhere\n\nRunning out of cash  [dollar banknote]  \n\nShit brand.  Service disasters\n\nDumb RobinHood fucks: \u201cBuy Buy Buy!\u201d",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla will close green for sure matter of minutes before it rips to 460 ! Tomorrow this will hit 490 ! Note that almost all stocks turned green after Powell\u2019s speech so Tesla will not fail on that  [flexed biceps]  [collision]  [bomb]",
+    "pred": "anxiety",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla Put options are so expensive.  [tired face]  [weary face]",
+    "pred": "depression",
+    "gold": "anger"
+  },
+  {
+    "sent": "Apple T-Minus 30 or less until BOOM  [collision]  GOES THE DYNAMITE  [firecracker]",
+    "pred": "surprise",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla Volvo got electric trucks coming out this year  [flushed face]",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Microsoft let yall banks know that an massive deposit is coming  [man dancing light skin tone]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla HAHAHAHAHAHAAHAHA DO YOU BULLS STILL NOT BELIEVE THIS STOCK IS A COMPLETE FRAUD?!! [clown face]    [man facepalming]",
+    "pred": "anger",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing I wonder who will cancel orders tomorrow  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla money does grow on tree huh! Me buying tsla at 400  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Facebook MOMO HEDGE SHORTS AGGRESSIVE FADE  [fire]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Boeing i sold off my 130 call before close had 5 contracts [grinning face with sweat]",
+    "pred": "anxiety",
+    "gold": "depression"
+  },
+  {
+    "sent": "Tesla Why did I sell my 8/21 calls yesterday  [man facepalming light skin tone]",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple tomorrow down another 2% easy !! All the bulls have left is ihope lol  [rolling on the floor laughing]  [face with tears of joy]    [grinning face with sweat]",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple Demand and average selling price is going down.  [sleeping face]",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Amazon \n\nGoing lower , diamond pattern is the most bearish , will drop down to 2500  [chart decreasing]    then it will rise to 4000",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla Going WAYYYYYYY down from here! [rainbow]",
+    "pred": "anger",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple awaiting patiently for new hod at $327.26  [face with tears of joy]",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla not cool TSLA I wanted $2099 to sell and it took the rug o it from under me! Hope we get our $2100 Monday we\u2019ll maybe  [man shrugging]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple last new iPhone reveal sky rocketed stock day before and after, imagine this year being the event of a decade, to the moon!!! Let's make some  [money bag] ",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Pfizer MILLION $ CALL expire in 3 days . THINK  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla  breaking 750 is the gate to 650 by Friday. Let\u2019s go short term bears  [flexed biceps] . \nDon\u2019t really care long term what happens.",
+    "pred": "optimism",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla were down a $1!! Wth!  [man facepalming]",
+    "pred": "anger",
+    "gold": "panic"
+  },
+  {
+    "sent": "Apple wonder where my march 20 puts will be trading tomorrow [wrapped gift]",
+    "pred": "confusion",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing  [police car light]  DO NOT BE FOOLED BY THE MESSAGE BOARD! This is the most bearish stock in the Dow. It will pushback hard before takeoff!",
+    "pred": "anxiety",
+    "gold": "panic"
+  },
+  {
+    "sent": "Pfizer ouch. See you break $34 by end of week. I wish I shorted this  [pile of poo]",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla Don't worry bulls, Elon can always announce another stock split if the stock gets too low !!  [face with tears of joy] ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Disney are the parks closed yet  [face with rolling eyes]",
+    "pred": "panic",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla  [clown face]  Look like the Bulls are winning. Check out the premarket tick by tick  [person running]  run up.. Money to burn  [fire]        and Bulls too trap..",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla going to be a good day [chart increasing]     [police car light]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Alibaba Break of 260, she wants to go to 250, get ready for some juicy juice, and let\u2019s get some Peking  [duck]  and  [fortune cookie]  for you.",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla the dip was more then expected and the rip will be even higher then expected  [smiling face with horns]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Facebook I absolutely loved how Zuck said these advertisers would be back  [rolling on the floor laughing]  bullish AF. I\u2019m glad some tech CEO\u2019s still have their balls. And what bad news, we already knew they were meeting with congress this month?",
+    "pred": "optimism",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple Bear  [bear]  Market! Hello  [waving hand]  More pain ahead!",
+    "pred": "excitement",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple 500$ a pop before the stock split  [dizzy]    [chart increasing]    [United States]",
+    "pred": "belief",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Apple Short term idea, this should trade below 109 by end of 09/18. Share holders/ longs need not worry. Option holders plan accordingly.  [raising hands light skin tone] ",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Alibaba This baby is rising again [red heart]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Google under 1K ready to buy big... long  [winking face]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Walmart the wsj piece literally has no new information- just a negative headline.  Nothing has changed and we still have a legit shot at TT, and, along with all the other positives.... [exploding head] ",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple Gene Munster Once a Top Professional Analyst, now a Venture Capitalist. Must be doing something right  [winking face]   [thumbs up] ",
+    "pred": "excitement",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Exxon Mobil very excited to sell my out at open [fire]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Jeffries? Never heard of her. \nBull GG on 3   [rocket]   ",
+    "pred": "excitement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla MONDAY IS GOING GO BE HUUUUUGE. THE BULLS WITH BALLS OF STEEL WITH BE HANDSOMELY REWARDED  [money bag]        [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla if you can't handle the fire  [fire]    get out of the kitchen! Buying opportunity coming",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple every Day bullish making money  [money bag] .",
+    "pred": "disgust",
+    "gold": "belief"
+  },
+  {
+    "sent": "Netflix TV 2.0 for 21st century. Now Cinema too  [cinema]  [dollar banknote]  [money with wings]",
+    "pred": "surprise",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla I think we just saw a small blowoff top  [man shrugging]",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Carnival I'm in here for the swimwear ..lol... [face with tears of joy]  sail away to oblivion",
+    "pred": "panic",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple I feel so bad for bears, I try to teach them some sense, but most lash out and call me a fool lmao futures green see you at $380, can\u2019t wait to see my calls surge another +100% tomorrow  [smiling face with sunglasses]  [dollar banknote] ",
+    "pred": "belief",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple - do you see what I see?  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla bears making up story\u2019s on this ER.. they forgetting the 48m in profits still held over for next qtr.. = next qtr green with profits... we looking at 25c profits all ready incoming for next er [face with tears of joy]   .. next qtr greener..",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla bulls think that investors will keep buying this falling stock  [flushed face]  sad really",
+    "pred": "disgust",
+    "gold": "depression"
+  },
+  {
+    "sent": "Apple Relax and breath. Very soon  [ghost]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Still much higher than yesterdays lowest.. Just wait.  [unicorn]   [two hearts]   [smiling face with heart eyes]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Facebook  [microbe]  definitely higher from here (day trade) .  [evergreen tree]  may even close the day flat",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing someone is really holding this below $170 oh well I\u2019m green!!! [bank]",
+    "pred": "surprise",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla  Did we get News ?. Why is this still up ?. Should be trading below $460 by now   [biohazard]  [part alternation mark]  [woman astronaut light skin tone]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing can someone tell me why they haven\u2019t downgraded this garbage  [wastebasket]  yet $265",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "JPMorgan yep glad I didn\u2019t sell,  [relieved face]  dividend secure!",
+    "pred": "belief",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla what if it printed $600 today  [face with tears of joy]  [face with tongue]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla  Holy shit, the gravity up here is awesome  [rocket]  [new moon face] ",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla my reaction when bulls thought they were going to see gains today  [face with tears of joy]  [skull]",
+    "pred": "anger",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Bank of America Corporation every dollar this goes up warring makes $34 million  [grinning face with sweat]  let that sink in",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing And squeeze not started yet  [rolling on the floor laughing]  [face with tears of joy]  [hundred points]  [collision]  [rocket]",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple seen this time and time again. When the comments on here look overwhelmingly green the rug pull is certain. Buying puts at open  [smiling face with horns]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Disney DISNEY IS ABOUT TO GET NEW PTs. Especially after yesterday\u2019s presentation. Too many catalysts  [rocket]",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Microsoft When is the next earnings date? thanks [folded hands]",
+    "pred": "optimism",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla who called the top here ? When everybody thought was crazy. Me moFos, me !  [man mage] ",
+    "pred": "anxiety",
+    "gold": "depression"
+  },
+  {
+    "sent": "PayPal poor bulls lmao keep buying that dip, The more you buy the more he\u2019s going to dip haha  [rolling on the floor laughing]    [oncoming fist light skin tone]  [woman facepalming medium light skin tone] ",
+    "pred": "ambiguous",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Microsoft I finally doubled down two weeks ago when I realized having this stock no longer feels like watching paint dry! [face with tears of joy]",
+    "pred": "depression",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla bought cheap call spread for tomorrow. Looking like 440 could happen tomorrow  [winking face]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing dropping now, will end in the red like yesterday  [bear] ",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla\nBack to eating outta cans Bears and stealing out your mom's purse \n [face with tears of joy]   [dollar banknote]  [rolling on the floor laughing]   Teslas going up today way up!",
+    "pred": "excitement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla , I'm + $25000 since my entry at $356.49   .. and Decided to keep it these 200 shares for Long time .  [smiling face with halo] ",
+    "pred": "optimism",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Walmart this is only the beginning  [yawning face]  [rocket]  [money mouth face]",
+    "pred": "optimism",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla I've made a  [delivery truck]   [articulated lorry]  load of $ on Tesla calls.  My gut is telling me to short this pig though.  GOD I am afflicted please help me!",
+    "pred": "anger",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla SOLD & SOLD MY NIO BE SMART TAKE GAINS & get back in on dips  [money mouth face]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Coca-Cola   [cup with straw]  Going up regardless but with Pepsi-Cola earnings on Monday it should shoot it up [rocket]  since its the same sector. [hundred points]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "UnitedHealth they pumped this in November last year when they thought Elizabeth Warren has the upper hand  [face with tears of joy]  . Buying more shorts",
+    "pred": "amusement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Elon pump the  [pile of poo]  out of this [double exclamation mark]",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Apple   Wow so much bs here today  [face with tears of joy]   .   Go on and sell do it !!",
+    "pred": "ambiguous",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Carnival sorry guys, I shorted this last night and made money on it this morning  [confused face]  I was long from an $8.50 avg to $16 sell. Bear market for this til it falls to $10",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla I bought the March dip at $434 and rode that rocket to the split! I am loading up the rocket again preparing for another blast off!!!  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Friday the 13th is tomorrow bulls y\u2019all still breathing after today  [clown face]  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla  all be buying at 360 thanks  [rolling on the floor laughing]",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Alibaba  [confounded face]    \n\nI\u2019ll be making adjustments to this plan.\n\nHopefully get a pullback and enter on the 245.45 break",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple absolutely beautiful sell day. Bull tears are sweet  [red heart]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple I\u2019ve never been so excited like this before for a stock. Their 4-1 split will surely bring new investors to acquire affordable shares. Long term investors will be rewarded significantly  [folded hands]  GLTA",
+    "pred": "belief",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Boeing power mf***** haha da bears be like  I lost my mommas money whaaaat?  [loudly crying face]  [rolling on the floor laughing]",
+    "pred": "depression",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla bears in the morning after buying puts  [woman facepalming medium light skin tone]  [oncoming fist light skin tone]",
+    "pred": "excitement",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Disney. When Woody contradicts Coronavirus, you gotta close the parks.  [chart decreasing]   Get well soon, Tom Hanks.",
+    "pred": "anxiety",
+    "gold": "depression"
+  },
+  {
+    "sent": "Tesla Can we get Pullback to 313 50MA so that Bulls can reload  [face with tears of joy] . Any news on offerings ? Is it done or yet to commence?",
+    "pred": "disgust",
+    "gold": "belief"
+  },
+  {
+    "sent": "Amazon many analysts raised the target price to at least $2400!!! [rocket]   [airplane]",
+    "pred": "belief",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Alibaba people acting like they lucked up and cheated on the Mother Luckin earnings [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple who else got those CALLs for cheap?  [face with tears of joy]  [money mouth face] Lol",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing I appreciated the cheap puts td for earnings  [folded hands light skin tone]",
+    "pred": "amusement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple I don\u2019t know what to say  [loudly crying face]",
+    "pred": "depression",
+    "gold": "depression"
+  },
+  {
+    "sent": "Tesla  What just happened?  [face screaming in fear]    Suddenly it's down?",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla tempted to take profit, hard with Elon\u2019s baby  [baby medium light skin tone]  [money bag] ",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla crashed just a bit the front of a model 3 and the authorised repair centre asked him 45.000\u20ac good luck buying one  [face with tears of joy]  I\u2019ll tell u sooner than later people will get it",
+    "pred": "optimism",
+    "gold": "disgust"
+  },
+  {
+    "sent": "PayPal Won\u2019t stay under $100 much longer  [money bag]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Disney THIS STOCK IS SO OVERPRICED LMAO THREE DAYS AGO IT WAS $125  [face with tears of joy]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla hahahaha i can\u2019t see the different between this and peny stocks. Bulls got f*ck hardddd today  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Disney Wendy Wu is truly a homecoming warrior  [man shrugging light skin tone]",
+    "pred": "depression",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple hey guess what I got a surprise for everyone!!!!!! Apple closes around 118-119 today  [grinning face]    [middle finger medium light skin tone]",
+    "pred": "surprise",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Boeing are you guys ready for this gap down to 155?!? Better sell quick !  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla the boys are back in town.  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Disney Weekly,  next week on high alert, cheap under 120  [police car light] ",
+    "pred": "panic",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla wow look what I\u2019ve just purchased, you can all make positions now and thank me later  [face with tears of joy]  [rocket]  [collision] ",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla  [face with tears of joy]  way oversold before event day",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Bank of America Corporation come to papa you over inflated pig! The next leg down will be bloody! [fire]  [cloud with lightning and rain]   [tornado]  [high voltage]",
+    "pred": "anger",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla  [rocket]        wait for what happen tmr  [money mouth face]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Carnival Soooo what\u2019s the upside here? Lol  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Microsoft this drops less than 2% about 2.5$ and literally ALL of the option calls are keeping their price ranges. What does that tell you.?  [smirking face]   [backhand index pointing up medium light skin tone]",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Google Lets do a stock split baby [winking face]",
+    "pred": "amusement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Carnival my puts are up .. are yours?  [bear]  [smiling face with horns]  [rocket]  [grinning face with big eyes]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple don\u2019t trade apple own apple. U will win long term.  [victory hand medium skin tone]",
+    "pred": "belief",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple successful day scalping apple  [bullseye]  $505+ monday",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Children, we\u2019re having  [bear]   [cut of meat]  for dinner !!!",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Netflix another short day [money mouth face]   in pedoville",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla almost time for trump to speak bulls are well done   [clown face]  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla maybe another stock split 10-1 can make this thing go up  [grinning face with smiling eyes]  [rolling on the floor laughing]   [face with tears of joy]  [grinning face with sweat]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Netflix lol it goes up a little and everyone is like see told you so it\u2019s bullish  [loudly crying face]  [face with tears of joy]   [skull]",
+    "pred": "anger",
+    "gold": "depression"
+  },
+  {
+    "sent": "Alibaba Moment of silence for shorts and puts...  [folded hands medium skin tone]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple  guys btfd on monday!!! So i can load up puts  [rolling on the floor laughing]",
+    "pred": "amusement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla poised to run, can it make the push to 2100 before eod? [thinking face]  [rocket]  [flexed biceps] ",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla in my opinion tesla should continue to run the rest of this week due to the battery day catalyst  [man shrugging]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla elon just tweeted tsla should be no more than 5 bucks and of story  [smirking face]  lets short and become rich",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla made a tiny little profit shorting for a few minutes. I know better than to bet against TSLA for too long. Bought some $600 calls for this Friday  [beaming face with smiling eyes]  [grinning squinting face]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple  just bought a IPAD did not need it just for my kids school work.  SMH.  No discount.   [backhand index pointing down medium skin tone] . [middle finger] !",
+    "pred": "surprise",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla Imagine a it gaps up to 1700ish tomorrow before bell and then 20% run after ER.. wow that would make this to break 2K .. There we go  [rocket]",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Alibaba let's go back to 220 next week  [thumbs up medium skin tone]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple  [police car light]  selling all shares. Owned since 2014, ill buy more in a few weeks this is topped the f out",
+    "pred": "belief",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla all these auto makers promise a lot of good things but fail miserably  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla WOW AH ITS A RUNNER... [collision]   [rocket]",
+    "pred": "surprise",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Carnival bears got silent all of a sudden.  [rocket]    [new moon face]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple this could still gapfill down  [man shrugging medium light skin tone]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing come on 125  [rocket]     \n\nFeels like Vegas now  [grimacing face] ",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple most expensive luck break i ever took.  [grinning squinting face]  all good now!",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla  Hey, bears! Just letting you know...$800 coming soon. Not pumping...just letting you know what will happen   [winking face]  [thumbs up] ",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla lol, next catalyst the anticipated battery day. Bold prediction -- battery day will disappoint investors and SP drops 15%. [zany face]  ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla you may have a gambling problem if you\u2019re buying here.  [man shrugging]  do as you wish",
+    "pred": "confusion",
+    "gold": "anger"
+  },
+  {
+    "sent": "Apple call holders get slaughtered tomorrow.  [smiling face with horns]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla nothing like the smell of Musk in the morning.  [smiling face with sunglasses]  [thumbs up]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Disney guys just wait to see Disney+\nGrowing Subscriptions on Q4 ER 11.06.20 \nI see soon a huge Bullish explosion  [collision]  \n$175-$250",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "NVIDIA lmao who is buying this stock in the clouds  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple My poor puts! They\u2019re getting greener & greener  [money mouth face]",
+    "pred": "optimism",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple  [clown face]  [backhand index pointing right]  we are in a  GLOBAL RECESSION [backhand index pointing left]",
+    "pred": "panic",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing rsi has plenty to run.\nTrade well lions and tigers and bears  [bear] . Oh no! [slot machine] ",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Exxon Mobil ...happy  [turkey]  day!\nI'm thankful for the last two days.",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Facebook News news and more news and still we sit.  [face with tears of joy]",
+    "pred": "confusion",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla after days and days of pain we are back with a little kick  [thumbs up light skin tone]  more to come this week  [flexed biceps light skin tone]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla  how does that China factory  look right about now let's  ask trump his opinion  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla who TF TOOK A DUMP  [speaking head] !!!!?????",
+    "pred": "anger",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing $241 to $155 in 1 week now five me $155 to $241 in 1 week  [man surfing light skin tone]   [smiling face with smiling eyes]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla It's time to board the choo choo train   [locomotive]  ....  [woman running]  [man running] \n\n [rocket]   ",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla ten minuets to 470-473\n\n [rolling on the floor laughing]    [firecracker]        [right arrow curving down]     [money with wings]       [ghost]          ",
+    "pred": "excitement",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla ms & wedbush got there  [bullseye] \u2019s as predicted  [face with rolling eyes]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Disney so no parks opening and maybe no nba? [thinking face]  [thought balloon]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "NVIDIA warning  [warning]  you again. We could see Dow $20000 or lower",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Microsoft I hope some of you realize that entire tech sector is down.   [face with tears of joy] .  Happens sometimes you know.",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla she feisty chill baby chill I got more puts to catch you  [face blowing a kiss]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple lol this market is to funny. Adding more here  [raising hands]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple Will be another  [green apple] day tomorrow.",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla don't laugh until it open tomorrow it just April fool  [smiling face with sunglasses]",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Alibaba hold your shares ! Next week Chinese delegation in US for treaty signing  [rocket]  [money with wings]",
+    "pred": "belief",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing yikes! This one can seriously DROP. Bastard!!! [face with tears of joy]",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla too early to tell! Papa elon gonna rescue us [smiling face with horns]",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Microsoft So what is to believe about an upside-down head and shoulders?    [shinto shrine]",
+    "pred": "ambiguous",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Disney - remember last ER? this didn\u2019t run but a day after... so hold and/or buy the dips.  [man getting massage light skin tone]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing Bulls have no clue on how to trade this equity! [grinning face with big eyes]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla  Always a run up after markets close for holiday etc..  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing green day, green day up to 139-141.  [rocket]       ",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla stock is taking and Elon is having Crypto Parties? Did i miss something [face with monocle]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla  [check mark button] LETS HAVE AN AMAZING DAY!! 400+ EOD [smiling face with heart eyes]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Amazon $3500? Do u smell bulls, what the Jeff Bezos is cooking  [shallow pan of food]   [grinning squinting face]  [rocket]  [fire]  [partying face]  [party popper]  [airplane] ",
+    "pred": "belief",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla I need to stop trading this ticker.... cannot take the excitement  [rolling on the floor laughing]  [grinning face with sweat]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Carnival The Pfizer Scam was a great way of luring retail money back into the market. Well done  [clapping hands]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla I am buying 20 extra shares from.Elons offering .who is with me ??  [slightly smiling face]",
+    "pred": "disgust",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Apple  going below 359$ this week  [smiling face with heart eyes]   [smiling face with hearts]   making profit on my puts :):)",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Carnival get out while you can [double exclamation mark]",
+    "pred": "anxiety",
+    "gold": "panic"
+  },
+  {
+    "sent": "Amazon NOW ANNOUNCE THE SPLIT! BOOM  [collision]",
+    "pred": "surprise",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla Pray to Musk he is your GOD.  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Carnival i didn\u2019t put puts on the spike [loudly crying face]",
+    "pred": "depression",
+    "gold": "depression"
+  },
+  {
+    "sent": "JPMorgan Good Morning  [sunrise over mountains]  [sun with face]  [money bag]  [sparkling heart]    [rocket]  \nGood ER, gain $2.92, up a lot today    ",
+    "pred": "belief",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Alibaba bought a single $250 call for 1/8/21 yesterday.  Yep, I\u2019m a real baller [face with tears of joy] ",
+    "pred": "depression",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla purchased 3 tsla puts $720 FEB. 28th today around $770  [bottle with popping cork]  [dollar banknote]  [money bag]       [clinking beer mugs]    [tumbler glass]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Google Keep eating Big Dawg! Glad I bought the dip at 1460 [flexed biceps]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Carnival huge 1.3M sell  [flushed face]",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla good luck with those teslas in this freezing cold  [rolling on the floor laughing]",
+    "pred": "optimism",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla  Bears  [bear]  are out for a little feast  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla knocking down inflated price, pictured tool is called \u201ctesla\u201d in Romanian language  [grinning face with smiling eyes] ",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple I\u2019m not buying stocks during any election next time.  [man shrugging light skin tone]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Facebook \n\nGoing lower , diamond pattern is the most bearish , plus lawsuits and higher taxes , this company will drop down to 225 .  [chart decreasing]    this is a great time to still get puts",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Walmart pos stock  [pile of poo]  shameful ! Not one Green Day since ER despite the previous markets runs. Dump or short but never long. You\u2019ve been advised!",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Boeing next few days I expect a drop... but who tf knows these days  [face with tears of joy]",
+    "pred": "confusion",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple we all know this is going to $505 right?????  [rocket]        [magnet]        $505         $505",
+    "pred": "disgust",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla back in, fully leveraged. Let\u2019s fly  [money mouth face] ",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Home Depot 2 trillion approved... this should be fun  [rocket]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple you guys got it wrong. The liberals can\u2019t get anymore sad because they were already sad to begin with  [man shrugging] . Got all my money vested in Apple. Apple is still gonna be the future as long as people needs phone for communication and life.",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla  [megaphone]  ALL ABOARD  [bell] \n$1000 tomorrow just to squeeze the bears out  [smiling face with horns]  [partying face]   [rocket]   ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Amazon The giant is setting up for another breakout. Just needs a bit more time. Consolidation is great!  [dizzy]",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing Awful close. Gap down to 120 sounds about right.  [rolling on the floor laughing]  [ship]  [anchor]  [chart decreasing]  [bear]  [paw prints]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla i got in at 800 thinking aaah if this goes to like 1000 this year that would be great.  \nthis is just insane.  [rolling on the floor laughing] ",
+    "pred": "surprise",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla $650+ see how they are accumulating below $600, they aren\u2019t gonna pay out those weeklies  [face with tears of joy] ",
+    "pred": "excitement",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla .... But by all means keep buying the dips.  [person facepalming]  Fukin retards. 380 today",
+    "pred": "anger",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla it\u2019s the final bull trap, load up them longs and say bye bye to your moolah  [thumbs up] ",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Amazon One of the few real company stocks that are going up.  Safe haven.  [slightly smiling face]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Apple crapple to $108 or below! hot trash  [fire]  big money screws retailers again. \n \nlets see if the crooks take it to 90\u2019s",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla Final our of a dying horse  [horse]  who clearly lost in the race... limping to finish line.",
+    "pred": "anger",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple took debit spreads for the swing on news as well.  [money mouth face]     Been on fire and I also post every morning before market open",
+    "pred": "belief",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla And this is why they ran up the price, how are those $600 calls looking?  [rolling on the floor laughing]  ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla  Alls I'm saying is..\n\nIf this stock price drops bc of the offering, I'm freeing up some capital to buy more. Seems like a win, win situation to me.  [woman shrugging medium skin tone] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Netflix adding calls for earning  [eyes]   this thing is going up! People still need to stay home for monthsssss",
+    "pred": "panic",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Amazon I\u2019m a bull here and usually always am but this weeks market...  [upside down face]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing even though I\u2019m a bear right now, it\u2019s not cool what they do here. They just trapped a bunch of bulls with shenanigans premarket. Market is biggest scam ever. BS manipulation needs to stop  [stop sign] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla propped for offering to get in place and set  [thinking face]   going to check into some puts from here this shouldnt be green   [eyes]",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Microsoft China had FB and other social media banned for awhile already so what\u2019s wrong with the tencent and tik tok ban  [yawning face]  [man shrugging]",
+    "pred": "confusion",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla Bulls, this was your time to make some money. Up next is the bears\u2019 second wave of  [fire] . [flushed face] ",
+    "pred": "panic",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla after debate . up 500  [rocket]",
+    "pred": "surprise",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla support wall at 375 gone, next big wall 370  [flushed face] ",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Boeing $180 in two weeks is possible!   [dollar banknote]    [rocket]",
+    "pred": "optimism",
+    "gold": "belief"
+  },
+  {
+    "sent": "Apple Get ready for next weeks discounts. Let\u2019s  See 90\u2019s [face savoring food]     Have a great weekend Everyone.",
+    "pred": "optimism",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla PSA: If you are still long, I recommend selling and buying in once the dust settles...likely before the weekend. Imo we are in for atleast 2 more down days before the stimulus packages are finally \"real\" and then we MIGHT stabilize  [backhand index pointing down]   until then",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple Retail getting slaughtered. Keep buying lil piggies [pig face]",
+    "pred": "anger",
+    "gold": "belief"
+  },
+  {
+    "sent": "Carnival what could happen in August 1  [man shrugging light skin tone]  [rolling on the floor laughing]  [clinking glasses]",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Netflix looooook our below pedos, TIMbER  [chart decreasing] ",
+    "pred": "anger",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Starbucks \nPuts are still looking beautiful collecting me money  [OK hand light skin tone]  to 70 overnight  [chart decreasing] ",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple who bought the dip today  [man raising hand]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Microsoft This market drop is stupid. Let's GOOOOOO! $185-$190 open  [folded hands medium dark skin tone]  [airplane]  [rocket]  [full moon]  [dollar banknote]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Amazon I like what I\u2019m seeing here!  [money mouth face]  will post my technicals later tonight  [money bag]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing All those gains for nothing just to head back down to last weeks prices [face with tears of joy]  [man facepalming light skin tone]",
+    "pred": "anger",
+    "gold": "depression"
+  },
+  {
+    "sent": "Berkshire Hathaway So surprised at this run!  [face with monocle]",
+    "pred": "surprise",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla Buy before S&P 500 Index Dec. 21!!! You won't have chance to buy Tesla because it will fly to the moon!!!!  [rocket]    [gem stone]",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla Will be green as usual  [smiling face with heart eyes]  [four leaf clover]",
+    "pred": "excitement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing When I see a time to short I short  [relieved face]",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Amazon I got some $3010 calls, bears do you all think I should hold? Will I cry to sleep tonight??  [rolling on the floor laughing]   ",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple \n\nGreat swing from yesterday \nMar6 $305 calls\n\n [money bag]   ",
+    "pred": "depression",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Airbnb  [musical notes]  Jaws music playing in background",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple I\u2019m so happy I stuck with my calls  [beaming face with smiling eyes]  huge beat!!",
+    "pred": "amusement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Carnival Got pretty lucky with puts I bought here this morning. Will hold into next week as major support was just broken\n\n [beaming face with smiling eyes]   [chart increasing]  [thumbs up] ",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla New recall for Crapshoot X. Steering wheel malfunctioning. Death  [skull]  Trap.",
+    "pred": "anger",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla market maker isn\u2019t going to be so nice &generous anymore, will lose grip from the selling that will occur. 40%+ drop coming.  [chart decreasing]  [kitchen knife]  [waving hand light skin tone] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "McDonald's Are they not going to update the market on their China store closure situation?  [zipper mouth face]    [face with medical mask]    #mcdonalds #coronavirus",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla \n\nNo mentioning of Tesla on CNBC  for a while now ! Once this hits $500+ negative campaigns will resume again from competition, P/E, overvalued, hyped and so forth !! \n\n [folded hands light skin tone] ",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing \n\nI guess I\u2019ll be buying at 85 a share in two weeks after reading and looking at that  [face with hand over mouth] ",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla today was a decent day. Need $500 tomorrow to make it even against the  [bear] .",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing who is ballsy enough to hold\nOver the weekend?! [face with tears of joy]  ",
+    "pred": "amusement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Boeing looks like lots of upgrade after worst ER, PT might increase to $5000 and BA will rise 50% today.\n [face with tears of joy]     ",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple ho ho ho! Let it rain money! [money bag]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Netflix I can not wait to see the subs in this tonight. Either everyone on social media is full of shut and didn\u2019t cancel their sub, or Thisnis gonna fricken tank if they did!!! OFF WITH ITS HEAD!!!  [snake] ",
+    "pred": "anger",
+    "gold": "belief"
+  },
+  {
+    "sent": "Walmart never thought I'd be this pumped about ole Wally world  [money mouth face]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Exxon Mobil Added at $59.93 Wearing a trail here!\nBullish long term from these price levels!  [beaming face with smiling eyes] ",
+    "pred": "ambiguous",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla volume was low today. MM\u2019s are going to have a fun two weeks coming up trying to hold this down.  [loudly crying face]",
+    "pred": "depression",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla My Bad !  [bear] ! Needs to flush to 500 to get rid of the froth in a global pandemic!",
+    "pred": "panic",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla scanners goin off! Get ready here we go  [rocket]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Disney these price level can Appl come in and scoop up DIS [folded hands medium light skin tone]",
+    "pred": "optimism",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Microsoft more for me to buy tomorrow  [face with tongue]",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple bears are getting desperate again  [rolling on the floor laughing]",
+    "pred": "anxiety",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple Damn I thought AAPL had enough red weeks, I should\u2019ve never stopped buying puts  [face with tears of joy] ",
+    "pred": "depression",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple see a morning red candle and everybody turns bearish  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla I am totally loaded on TSLA puts and no longer holding a short position. Today just bought some $820 puts expiring this week just for fun. Looking good so far.  [folded hands]",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla million mile  [eggplant]  for the  [ox] s",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "I\u2019m going to short Apple and get that new iPad Pro with Dual Cameras  [camera with flash]",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Amazon hope y\u2019all bought the dip [smiling face with sunglasses]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla head and shoulders just formed  [chart decreasing]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple  [man wearing turban]  [alembic]    by now and next this headed back to $248  [see no evil monkey]     [bear]        .",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple 9/25 puts are primed and printing. Up 60%  [man detective]  do your DD",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla So happy there\u2019s more room for shorting yay!!!!! Love it. Thanks bulls for putting more money. Can\u2019t wait to next drop  [face with tears of joy]",
+    "pred": "amusement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Boris Johnson  [face with medical mask]  today \n\nTrump & Musk   next week \n\n [grimacing face]     [firecracker]     \n\nTsla to $320   ",
+    "pred": "anger",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla LISTEN TO THOSE BEARS THEY HAVE BEEN RIGHT 2k points ago  [rolling on the floor laughing]",
+    "pred": "amusement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla I am officially 16x on this stock in about a year and 1/2. INSAIN!  [clinking glasses]",
+    "pred": "surprise",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla this market is selling people Koolaid and telling them it\u2019s patron  [man facepalming]",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Netflix lmao that\u2019s all the juice  [cup with straw]",
+    "pred": "amusement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla this is what Monday looks like, added 7 shares  [grinning face] ",
+    "pred": "amusement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing  [backhand index pointing up light skin tone] This guy is full of shit!",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Microsoft wake me up when it\u2019s over...lonnnng and strong  [flexed biceps light skin tone]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla oh my god, how did this go down? They made .50 a share profit off of regulatory credits  [face with tears of joy]  it should have been at $2000 a share. This will end bad for the bulls who recently bought in sad to say.",
+    "pred": "anxiety",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Carnival the same emotional traders that just sold will change their mind like the wind and get back in after the market opens  [face with rolling eyes]  [face with tears of joy]  [weary face]  [woman facepalming medium skin tone]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple WTH  [grimacing face]  just bought last week at 130!!! Will check back in three weeks",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Netflix seems to be a trend with this POS. it\u2019s the only content they allow nowadays. definitely strange  [face with monocle]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Amazon $2000 incoming lol bears you can keep Dow Futures down but not Amazon...It\u2019s performance far better than 30 Dow Jones companies combined  [winking face]  [rocket]  [comet]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla better gap down so i can get cheap share.  [clown face]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla complete confidence in 650 bonkers style today. Watch.  [strawberry]  [man singer]",
+    "pred": "anxiety",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla Aerosmith - Cryin' plays loud in the background. When you failed to load up on more shares at $408  [loudly crying face]   [crying face]   [rolling on the floor laughing]",
+    "pred": "depression",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Boeing Give me 240 I will sell my house and buy.  [grinning face]",
+    "pred": "depression",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Market dropping just a smidge, we still got $300 more to go  [face with tears of joy] ",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Alibaba wow my puts racking in!!!! at 100% !  [heart decoration]",
+    "pred": "amusement",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Apple Aug 28 500c.....for the win  [upside down face]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Amazon first time I decided to hold and not day trade this stock and I\u2019m bag holding with no end in sight  [face with tears of joy]",
+    "pred": "depression",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla Next  Friday will return to its actual price of $ 805! [chart increasing]     [rocket]      [man shrugging light skin tone]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple Cute selloff, back to our regularly scheduled bullish programming  [chart increasing] ",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing bears trying again?? I\u2019ll take it at this sp  [money bag]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla take your meds for crying out loud  [cat with tears of joy]",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Amazon hope u naiive Bulls took profits today  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple let\u2019s have a great week !   [rocket]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla hi bears, how many of u got margin call? Don't lie and don't be shy  [face with tears of joy] ",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Disney Bye bye Disney!! See you again at 50  [waving hand medium light skin tone]",
+    "pred": "amusement",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla germany news was released yesterday [face with tears of joy]  bulls getting desperate",
+    "pred": "panic",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Boeing \n\n115-118 looks juicy if we can reach it , I\u2019ll Lor  [rocket]  [fire] ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Bears are not welcome...in this party  [party popper]",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple should I buy more for the long term?? [cold face]",
+    "pred": "optimism",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla Again, $930 MONDAY, FOMO all the way over $1000+ [folded hands medium dark skin tone]   [airplane]   [rocket]   [full moon]   [dollar banknote] ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla stock & SpaceX timing their rocket launches... get ready  [rocket]  #2000",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Amazon currently in the green with calls but im holding cause I got too much time left  [man shrugging medium skin tone]  [star struck]  This week should be interesting  [face with monocle]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Alibaba 245-250 tmr I asked for 235 for today and it gave me more  [face with tears of joy]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla   OMG !!!  Seriously..... who would sell this stock ????  Very long.  Buy and Hold.   This is how Millionaires are mad people  [face with rolling eyes]",
+    "pred": "disgust",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Disney why does it go up?..  [woman shrugging light skin tone]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Apple bulls on today\u2019s losses, \u201cit\u2019s just a pullback bro! Totally healthy. Everything is fine! Bears are a bunch of clowns  [clown face] ...everything is fine...\u201d",
+    "pred": "anger",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla all you new Tesla bulls realize why veterans are short this stock \nThanks for 28k two day paycheck Elon  [face blowing a kiss] ",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla was that a Short attack on weak hands?  [eyes]",
+    "pred": "confusion",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Walmart holding onto my $149 puts. Ache out is $39. Got a handful  [face savoring food]  [money bag]",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Pfizer finally it\u2019s moving I got on just in time. Let\u2019s go time to double up  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple Easy money  [money bag]  \nAmazon next should be much lower. I think people have become way too complacent.\nGood luck to us all.",
+    "pred": "belief",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla no bears in sight  [flushed face]  they\u2019ll come later when it drops 0.5% and try to get you to sell all your shares  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Disney who loaded up bigly at open like I said last night?  [money mouth face]    What happened to the fake bulls who went fomo and tried to get calls at open?  [pile of poo]",
+    "pred": "anger",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla This dummy can\u2019t even turn on the sound  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla $500 pop this! \nAll bears beware when this was 250 post split everyone said it would drop to $40 lol now your all hiding and bulls keep this power train going  [mechanical arm]     [rocket] ",
+    "pred": "belief",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla \nAll the bulls on here\n\u201c BLAH BLAH !!!! Blah blah blah  [grimacing face]  [folded hands] ",
+    "pred": "anger",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple to the  [crescent moon]  we ganna steal some bear money",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla calm down bears wait till the morning [face with tears of joy]  [sneezing face]",
+    "pred": "ambiguous",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Microsoft  load up and hold give it 2 months 180$ is your target  [bullseye]",
+    "pred": "belief",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple got some puts here, they were at a discount, what can I say  [ghost] ",
+    "pred": "excitement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla  Such a model of factory organization and efficiency.  That\u2019s Tesla!    [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "belief"
+  },
+  {
+    "sent": "Apple Went short at $114.99 since that\u2019s the only way to make now apparently  [man shrugging light skin tone]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla Down she blows this on low volume pre market.. imagine when the tutes dump their bags to retail at market open  [face with tears of joy]",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Carnival poops poops I did it again..\nWas that a song [eyes] ",
+    "pred": "ambiguous",
+    "gold": "depression"
+  },
+  {
+    "sent": "Tesla Bulls cheering that this only went down 7% when the s and p dropped 3.5%. What happens when the s and p drops 40%?  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla bulls running out of juice.  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Bears  [bear]  are still BS\u2019ing.....Wake Up Bears...LMFAO!!",
+    "pred": "anger",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Facebook oh baby my 277.5 roll ups  [smiling face with heart eyes]",
+    "pred": "optimism",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Facebook fb  [ambulance]  may be in trouble get out while you can  [camera with flash]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Facebook the  [clown face]  Cramer on CNBC just finished bashing company... always do the opposite, we\u2019re going to rip higher!",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Try to buy puts at 479  [airplane arrival]  [fire]  [money with wings]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Boeing It will need to break the $170 for a nice squeeze! She\u2019s almost back to day highs in AH trading  [fire]",
+    "pred": "optimism",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple how it will be if open at 115  [smiling face with heart eyes]",
+    "pred": "confusion",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple i like my eggs  [egg]  cooked sunny side up. With a side of T-bone steak.    Apple is a 5 star company.",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla 2 lotto Mar 13 715 puts I bought yesterday are up bigly  [thumbs up]",
+    "pred": "belief",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Boeing as Bob Dylan said, \u201cHow does it feel!?\u201d   [rolling on the floor laughing]  bulls",
+    "pred": "amusement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Microsoft just like a penny stock  [see no evil monkey]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla old news  [yawning face] . Still holding my puts",
+    "pred": "confusion",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla literally phenomenal!!! I love it!  [smiling face with smiling eyes]",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla according to Tesla bulls when it bounces of the new bottom it starts moving up and  [rocket]  [rolling on the floor laughing]  [face with tears of joy]",
+    "pred": "excitement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla we\u2019ll that was an easy short rip fanboys  [beaming face with smiling eyes]  [pig face]  [kitchen knife]  [cowboy hat face]  [United States]",
+    "pred": "excitement",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla Who is buying the $420 dip?  [red heart]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla imagine being the bull over 780 looking at it now and still not selling after tomorrow opens down another $130 ... [face with medical mask]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple  [police car light] Power Hour didn\u2019t even happen!",
+    "pred": "optimism",
+    "gold": "depression"
+  },
+  {
+    "sent": "Apple easy money  [money bag]  buy the dip!",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Pfizer my spidy senses tell me this is gonna swan  [swan]  dive and won\u2019t go pass 45 bucks",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla Realistically I think ER COULD go either way.. I\u2019m thinking of a straddle mostly bearish though because revenue could be abit low.. however straddles will print. \n\nLooking forward to our 570 victory tomorrow! See you at the top bulls! [chart increasing]  [rocket]  [eyes] ",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing robin hooders are propping up the stock price.  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "NVIDIA Listen to Financial Dinosaurs and Fake Traders and you will do well.\nNot.\n\nInvest in Future Not Past  [money with wings]         ",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Walmart some one please help me understand how this is falling when it had beat the earnings under this pandemic.... this should be FLYING right now.  [pensive face]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Alibaba Oppenheimer PT $323 your  little brother is coming ANT  [ant]  Financial  [cowboy hat face]",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla this short position of 1,921 puts  15/5/20 795p deserves an applause .. [rolling on the floor laughing]  ",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla all the way down to 145 [ghost]",
+    "pred": "excitement",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla we gonna have a base in the moon is elon saying tesla would go to the moon  [crescent moon]",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Microsoft i have calls expiring 10/23- take my losses and rip or hold? I never ever ask this kind of question but given the nature of the market, i dont know what to believe anymore.  [person facepalming medium skin tone] ",
+    "pred": "depression",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Disney the gift that keeps on giving...  [wrapped gift]  [bottle with popping cork]  getting Disney at $87.00 hast turned priceless... 138 million Disney plus subscribers, imagine when they finally open the parks.",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla when do i buy?? Waaaaaa  [loudly crying face]",
+    "pred": "depression",
+    "gold": "panic"
+  },
+  {
+    "sent": "Netflix yup she will head to 450 cafe this weekend  [smiling face with open hands]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Disney HAHAHA oh Sherry where you go?  [smiling face with open hands]",
+    "pred": "ambiguous",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla just think. If this halfed in price from here it would still be trading at 500 times earnings.  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla happy for the sudden surge, gave me profit and let me get out of my position. Let\u2019s see that 300 next so I can reload  [smiling face with hearts] ",
+    "pred": "optimism",
+    "gold": "belief"
+  },
+  {
+    "sent": "Boeing Going  [money mouth face] GREEN  in.....3....2...1... [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple The quarter was a beat, the fact that IPhone sales were down is legitimate and profit margins were up! This is a buying opportunity for us longs!\n [rocket]   [money bag]   [dollar banknote]  ",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla need my beauty sleep  [sleeping face]  for another stockgasm tomorrow  [money mouth face]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla this and dpz. My favorite  [smiling face with heart eyes]  right now",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Amazon THE FUNGUS IS AMONG US!!!!\n [hundred points]    $2800 soon  [rocket]   ",
+    "pred": "excitement",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Microsoft guess it doesn\u2019t matter if I think this is just another flu, but the world thinks it\u2019s the devil virus.  [man facepalming light skin tone]   guess I\u2019m out till this settles....I\u2019m gonna regret this by morning",
+    "pred": "anger",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla sold 10 puts at close  [sad but relieved face]  still have a fair amount, but kickin myself a little rn",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Disney FEDS gives us a break!! Can we at least see $80s today!!  [grinning face with smiling eyes]  Damn!",
+    "pred": "optimism",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple Direct payments to Americans and pretty soon in a few weeks a Corona virus vaccine  [syringe]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Last Fri. I stated that this would gap down leaving the last 3 candles as an Island reversal gap....and there you go........ [bullseye]  [man student]",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Guess it finally came... especially when one no excepted it  [face with tears of joy]",
+    "pred": "confusion",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla BEARS I can\u2019t sleep becuase I made so much money.\nYou can\u2019t sleep becuase BUWHAHAAHAH\n [rolling on the floor laughing]   ",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla  wow shorts are about to lose another 40 billions usd. Remember when tesla was 2200 per share a couple of months ago????  \nthat\u2018s right!  \nIT IS GOING BACK TO 2200 + \n \nPT 2200 -7000!!!  \n [rocket]         [money with wings]            [United States]     ",
+    "pred": "excitement",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Amazon $2500 To Da Moon SOON! WOW!  [call me hand]  [collision]  [rocket]",
+    "pred": "surprise",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla  [fire]  [backhand index pointing right]  [money with wings]  [man running]  [man shrugging]  i try... +1,000%  from alert,  1 day",
+    "pred": "anxiety",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Apple This going to be fun  [shushing face]  [partying face]",
+    "pred": "amusement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla hey bulls, it for along haul or long hole? [face with tears of joy]           ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple buy the dip! To the moon!!  [rolling on the floor laughing]",
+    "pred": "ambiguous",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Facebook  tomorrow.  [bear] . All the best  better luck next time bulls.",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "BTO Bank of America Corporation CALLS $26 10/30 @ .52  [sparkling heart]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple I appreciate y'all letting me get back in with my call at a nice price  [beaming face with smiling eyes]  we can move forward now! Thanks a million  [grinning face with smiling eyes]",
+    "pred": "amusement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple Bears think every company will crash and burn.  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla let do the jump tomorrow 925-940 open with green market  [star struck]  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple Liu clearly stated a lot of IFS in his speech. China will buy 50 billion in ag IF China will buy this and that only IF  [grinning squinting face]  [grinning face with smiling eyes]  [rolling on the floor laughing]",
+    "pred": "anxiety",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple I can't laughing at people who bought options for this.week. sell it before it goes to 115$  [face with tears of joy]     [rolling on the floor laughing]",
+    "pred": "surprise",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla beautiful day trade thanks guys  [bottle with popping cork]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla Usually this is when you sell, but this is a freak stock.  [grinning face with sweat]   ",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Carnival A couple of months from now, the media will move on to Election Coverage and people will want to take  a cruise. Carnival is too strong to fail.  [flexed biceps medium light skin tone]  (Plus we have the Saudis with us.  [thumbs up light skin tone] )",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla 4:30pm Eastern Time\n              3:30 Pacific time \n [rocket]    [collision]      ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Tesla red world is ending  [face with medical mask]",
+    "pred": "panic",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla what a joke. The value of BMW up, afterhours!  [face vomiting] ",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Airbnb yeah.. the train is not even stopping at the station  [confounded face]  [crying face]",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla remember it entered the squeeze on the down, good luck in the next hours to both sides of this  [face blowing a kiss] ",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla stop trying to kee this down! Let it go to $520-$550 and stay in your own lane  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla  I am selling my stocks this thing got corona and is dying fast sad to leave my rock star  [star]  of the year",
+    "pred": "anxiety",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla Another split after battery day!!! [money bag]         [beaming face with smiling eyes]    [clinking glasses]",
+    "pred": "surprise",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Exxon Mobil even elon says prices are too high  [slightly smiling face]  that means overvalued. WSJ news says \u201c the market agreed\u201d  [grinning squinting face]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "NVIDIA I\u2019m so happy with this stock  [rocket]  [fire]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Remember my children. Tesla is ALREADY more than just cars  [automobile] . They do solar panels, battery storage and their self driving A.I. steers them towards a tech company. All you  [bear]  say 10 Hail Marys and buy the dip. You are forgiven my son  [folded hands] ",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla i am long until it retraces 10 % then i dump my  [briefcase]",
+    "pred": "depression",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla  [face with tears of joy]    premarket 812$ lmfaooooo why couldn\u2019t you hold, yea buy puts why not Ill buy puts once it reaches 1000+",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Alibaba may go parabolic to my 2nd pt from here [money with wings]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing people buying this pos? My  [rolling on the floor laughing]",
+    "pred": "amusement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple should\u2019ve sold today, this looks like a clear down day tomorrow  [pensive face] ",
+    "pred": "depression",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Facebook advises a guy to get 200-215-230 call butterflies and didnt get myself any.  [unamused face]",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Exxon Mobil I don't see a future here. Unless they break off and start another venture (sell coffee [grinning face with smiling eyes] ). Once dividends go, it's a wrap...",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Microsoft gets $10 billion dollar deal still won\u2019t even move 1 percent  [face with tears of joy]",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Facebook Mark  [police car light]  Selling his personal shares today [grimacing face]  [face screaming in fear]  [flushed face]",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Alibaba Broke out of that downtrend. That 211 seems like it was the bottom [chart increasing]",
+    "pred": "panic",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple Good morning Bulls. How ya feeling this morning knowing y\u2019all got trapped?!?!?  [face with tears of joy]  [bear]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Amazon fool proof plan today. 3250 was your LIS.  [face with tongue]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Bank of America Corporation I bought you yesterday. $18 was the target now $30  [crossed fingers]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla bulls are confident ...doubling their position size  [shushing face]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Pfizer the day this thing gets fda approval  [smiling face with horns]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple The last minute rally from Friday was just A? You guessed it... just a Dead  [skull]  CAT  [cat]  Bounce.",
+    "pred": "excitement",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla ok all, have to scrounge for a ticker elsewhere today! Remember when it gets like this: little dip then RIP! Lol  [backhand index pointing down] ",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla BULLS WELCOME TO BAG HOLDER USA  [weary face]  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Facebook thank you bears for the cheap calls. 240 c payed out but  [money mouth face]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Pfizer all this wait for only 2% on a vaccine news smh are you kidding  [pouting face]",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Facebook Where\u2019s all those \u201cjust bought puts, its so easy\u201d guys at 200? Shouldn\u2019t you be buying your puts here?  [smiling face with sunglasses] ",
+    "pred": "ambiguous",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla 350 I\u2019m in for call but for now my put are working  [face with tears of joy]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla looking more and more like a bear day tomorrow. Sorry bulls  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Mastercard the Vote of confidence here is that Insiders bought shares ...yum [rocket]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple next week back 130 by iPhone 12 launch 150 [rocket]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Bank of America Corporation this stock has been killing me  [skull]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla . Sell cars  [automobile]  cars   cars  . No profit. BuT Govt. Regulatory credits. Lots n lots of profit to report. what kind of fkn growth company is this now",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla basically saying there\u2019s nothing to see. Come back in 3 years  [man shrugging light skin tone]  i\u2019d take my money out and put it elsewhere.",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla if I get a 300% return on my call next week, I will order one pizza or Venmo $15 to one person. Like this post for a chance at that  [zany face] . (Foreal)",
+    "pred": "depression",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple big short coming 2 week notice !!! Red Alert  [green apple]  to  [red apple]",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Alibaba something great will happen soon  [unlocked]  [SOON arrow]  [rocket]",
+    "pred": "belief",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla only ev I wouldn\u2019t short haha  [shorts]    [fire]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Boeing An FAA spokesman said \"work is still ongoing\" on the MAX certification.  [clapping hands]  ",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla did you buy the dip?!  [rolling on the floor laughing]",
+    "pred": "ambiguous",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla fanboys expecting a thousand dollar move in red market.  [rolling on the floor laughing]  Short the pop. These cars don't run on gas. Just electricity and 100 dollar bills",
+    "pred": "excitement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Amazon could we retest the low today and get back to bull market soon after  [double exclamation mark]",
+    "pred": "belief",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla last call to get on the train  [locomotive]",
+    "pred": "disgust",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Disney a green to red move here is bad news. Also expected  [chart decreasing]",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Google Melt up to 2k [fire]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla \n\nMy lil put debit spreads still safe at $432-$433 expiring 9/18. [face with monocle] ",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla is the new COVID. Know anyone that has it? Lol  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla battery day battery day. Keep loading your savings and see what happens  [bomb]  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing you guys are insane if you\u2019re buying this now they haven\u2019t even issued quarantines yet which most likely will happen\nWait for the price to drop more  [man shrugging light skin tone]  [man facepalming light skin tone] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla Part of me wants the stock to drop because Chanos just cut his short position.  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing I don\u2019t think Monday will be green so I\u2019ll hold my put till the  [man shrugging light skin tone]",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla \nGive a Bear a hug this week they need it!\n [rolling on the floor laughing]   [grinning squinting face] ",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Johnson & Johnson you should invest in companies who sell hygiene products now... like disinfectant and stuff like that.  [face with tears of joy]",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla i will call todays tesla earning as \"THE MAGICIAN\"...  [face with tears of joy]    i have no short position just for fun  [rolling on the floor laughing]   ",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Microsoft Shortie trap could be huge .. [face with hand over mouth]  [rocket]  [beaming face with smiling eyes]  [flexed biceps]  [thumbs up]  [heavy dollar sign]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Apple who\u2019s shorting this in an iPhone  [face with tears of joy]",
+    "pred": "ambiguous",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla Imagine the CEO tweeting lol and stonks after your stock crashes and burns [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple only question is do we dip and rip or gap up and fade  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Apple Breaking: Apple is working with Tesla to make an icar pro. Wheels sold separately  [money bag]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Apple I see everyone posted about this. My turn.  [backhand index pointing down]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla will hit 2k. BEARS keep losing  [rolling on the floor laughing] . My profile will be hella green. How about yours last few days bears?",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Disney I can wait it out for 130.00 it\u2019s coming. Keep those parks closed  [face with medical mask]   [sneezing face]",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla Elon is on Bears side  [money mouth face]   , Bulls are in shock  [pleading face]  [flushed face]  [hot face] ",
+    "pred": "disgust",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla who\u2019s ready for 430-450 pre market tmw!?  [hot face]",
+    "pred": "panic",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla  [rolling on the floor laughing]      Bulls r still waiting for the FOMO buying that isnt going to happen. Enjoy being back in the 400's monday",
+    "pred": "amusement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Starbucks Full year guidance unchanged but China will materially impact earnings next quarter and for the year  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Boeing whats up my fellow bulls , how is that feel  [rolling on the floor laughing]   ",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla you will never walk alone - TSLA, stocktweets...no wait, that\u2019s liverpool isnt it? We all live in a TSLA submarine  [rolling on the floor laughing]   [thumbs down] ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "NVIDIA Tried to warn some of y\u2019all. I\u2019m seeing a broader based sell off in tech coming. We\u2019ll see. GLTA  [thumbs up medium dark skin tone]  [blue heart]",
+    "pred": "optimism",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla must be that song from Elon [face with rolling eyes]",
+    "pred": "disgust",
+    "gold": "belief"
+  },
+  {
+    "sent": "Apple $130 by Friday, $150 at or after earnings  [rocket]   ",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Amazon 28!!!!! lmao..what can I say [man shrugging]",
+    "pred": "confusion",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla can we do -$100 in 1 hour?  [pig]",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Boeing silly bears... it's way too early to be predicting the futures markets by open tomorrow. Nice try tho!  [thumbs up]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Pfizer guy!!! This is more important than that toy  [teddy bear]  company Apple  [green apple] .... $85.00 soon",
+    "pred": "belief",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Squeeze the $$$$ out of shorty! Nasdaq up. S&P and Dow down. Rotate back! Lol [smiling face with sunglasses]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Amazon holy shiiiiiiit we feast tonight boys! Let\u2019s get this DINNER!  [shallow pan of food]   [fork and knife]  NOM NOM NOM NOM NOM",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "So... Apple calls... whose rich today with us?  [smiling face with smiling eyes]",
+    "pred": "amusement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing LOL let\u2019s make built more planes  [airplane]  that we can\u2019t fiy bc ppl are scared to leave anywhere LOL  [face with tears of joy]",
+    "pred": "excitement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla $457 at open and a close of $621+ remember where you heard it first  [beaming face with smiling eyes]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla \nbuy the dip  let's say  $100  [rolling on the floor laughing]   ",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Boeing will be below 215 by Friday. The angry gamblers here are all holding 240 calls  [woman tipping hand light skin tone]  [wilted flower]  [beaming face with smiling eyes]",
+    "pred": "ambiguous",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Alright, that's it...... I'm in. Show me the moon and stars Elon  [rocket]  [party popper] ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Second YASSSSSSSSSSSSS from me today...YASSSSSSSSS  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla  TSLA doing well but the new kid on the block?\n\nThere's your 10 x\nI remember nio at 2.19\nO the heady days of last year  [smiling face with sunglasses] ",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing Make money on the wave, I\u2019ve become a day trader sell high buy low you can\u2019t lose  [money bag]    tomorrow should be another great day for it  [flexed biceps]  [thumbs up] ",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Netflix ya'll looked into insider trades on this POS? Too bad netflix execs dont believe in themselves as much as you bulls do  [face with tears of joy]",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "JPMorgan all banking   [pig] s going down",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple Apple  [red apple]  only goes up against Newton\u2019s law of gravity.",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple lol don\u2019t recommend buying contracts Monday is the split just enjoy the ride [rocket]  [money mouth face]",
+    "pred": "amusement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Amazon  sold all my shares at 2052. Maybe too early but I wanted to lock profit  [smiling face with horns]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Apple I'm a full-blown Bull [thumbs up] . But anyone who thinks this will not affect APPL is crazy.",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla definitely won\u2019t be surprised if this goes under $600 today. It\u2019s going to happen, WHEN is the question. Could be today.... [light bulb]  \n \n [chart decreasing]  [fire] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple Fun times . No panic  [shamrock]",
+    "pred": "panic",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Walmart Bought back the 55 calls I sold as a hedge yesterday. Expecting consolidation for a day or two and then another rip up. After a day or two I will sell all my ITM calls and buy OTM.  [smiling face with sunglasses]",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla 1000 before end of week??  [chart increasing]  [folded hands]  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla its looking like a massive bull trap or bear trap on the 15mins,   [face with tears of joy]  [fire]  [teddy bear] ",
+    "pred": "excitement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla bears salty about yesterday but I\u2019m grateful  [folded hands medium light skin tone]  also OPTT looking like she ready to pop",
+    "pred": "belief",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple holding $125 Jan c, $135 Feb call, $150 March call no plans to sell till the month of then buy shares  [green apple]   ",
+    "pred": "optimism",
+    "gold": "belief"
+  },
+  {
+    "sent": "Alibaba Who else is glad they sold in 240s yesterday...  [grinning face with sweat]",
+    "pred": "optimism",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Disney she\u2019s been on track for a few days now! This is exciting af to be frank  [money mouth face]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla pinning some trolls on my wall of shame again. They prob still holding and lost out on profits while I locked in $7K today.  I plan to reshort on any bounce tomorrow. Time after time these ppl holding for the moon  [man facepalming light skin tone] .",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Disney this is dumping while spy is going higher  [rolling on the floor laughing]  let\u2019s just wait till this is an official national emergency",
+    "pred": "panic",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla come to think about it, I\u2019m glad this company was not included in the s&p 500 index. Have you seen the performance of those stocks included? Abysmal since... [face with tears of joy]     ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla hack or not which I think it's real, doesn't matter this goes down until factory opens , 350 might not even hold  [man shrugging] ",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Boeing See ya\u2019ll back at $350+  [money mouth face]  [face with rolling eyes]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla EOD would be over 740! [chart increasing]   [rocket]  [check mark button]",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla  [eye]  [mouth]   differents from yesterday zero news and today has news. Let's see the out come play out!",
+    "pred": "surprise",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple  [musical notes] this is how we do it  [woman climbing light skin tone]  [money mouth face]  [green apple]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Walmart I looove how this stock trades! Very healthy & sustainable move [battery]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla but wait,bears said it definitely going under 200 since Tesla closed factory [rolling on the floor laughing]    ",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Facebook  investing is the healthiest addiction I\u2019ve ever had.  [money bag]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Pfizer opps who has 600 contacts  [thumbs up]  [face with medical mask]  [collision]  [syringe]  [grinning face] ! Me me me! Time to explode!",
+    "pred": "disgust",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla HAHAHAHAHAHA. Fucking clowns. Say bye bye to 500. Bag holders created.  [victory hand medium light skin tone]  [clown face]",
+    "pred": "anger",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing drop monday incomingggg [folded hands] \n\nPlease dont bash me. this is just my trading strategy.",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla wake up monday , another huge drop when they hear shanghai factory closed for another month , why risk doubling down on infection . 740 for a single factory lol . Thats what people were paying at 200 -300 for in q 3  [clown face]  [skull and crossbones]  [man shrugging]  [thumbs down]  [face with tears of joy] ",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple outside your mind if you think this will hold  [face with tears of joy]",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Pfizer I think bulls should load 40$ 12/18 calls, going for cheap  [grinning squinting face] ",
+    "pred": "disgust",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing I  [red heart]  U. That is all.",
+    "pred": "amusement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla tweet from Ross Gerber. Cool  [smiling face with sunglasses]  one [wine glass]  [four leaf clover]  [rocket]  [smiling face with open hands]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla But there is BUTTery day!  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "PayPal  90 P/E needs a 180% growth to make sense  [bear]",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple Got My iPhone 12 Pro this weekend.....Faster, Louder Speakers, Nice OLED, Quick Charging MagSafe.....I\u2019m Loving it!  [smiling face with hearts]  [mobile phone]  [thumbs up light skin tone]  [rocket] ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla This is not the dip you want . Wait till it misses and tanks $150. \nSurprise surprise sick people aren't ordering Tesla's whilst they are in quarantine. WoW who would of thought . [man shrugging]  [man facepalming]  [woman shrugging]  [hear no evil monkey]  [see no evil monkey]  ",
+    "pred": "anger",
+    "gold": "panic"
+  },
+  {
+    "sent": "Walmart \n911 operator: yes?\nMe: I\u2019d like to report a murder\n911: where did it happen?\nMe: to my Walmart calls right before the markets closed  [disappointed face] ",
+    "pred": "anxiety",
+    "gold": "panic"
+  },
+  {
+    "sent": "Apple with all time highs again the market seems to enjoy war very much [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Facebook kinda early for Santa to show up [money mouth face]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Carnival  coronavirus vaccine will begin to become available in the United States \"probably by the end of the second week in December,\" Centers for Disease Control and Prevention Director Dr. Robert Redfield  [man dancing]  [United States]  [party popper] ",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple sorry guys....who is still waiting the 96$  [face with tears of joy]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Carnival only fools will buy worthless equity that pays no dividends when it's junk bond pays a coupon of 11.5%  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Every time I see one of these goofy looking Tesla shitboxes on the road I just laugh at the douchebag driving it wearing a mask  [face with medical mask]",
+    "pred": "anger",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla literally went up the entire day [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Microsoft great time to buy after today\u2019s dip  [money bag]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla but but but JPM raised PT to $1200  [face with tears of joy]  I think it is gonna hit the ground before going to the moon  [grinning squinting face]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Maybe Biden will win and save the country?  He said his plan is to have more testing  [face with tears of joy]  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Pfizer pfizer up almlst 6% in 40 minutes unheard of  [face with tears of joy]   [money bag]",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Bulls don\u2019t know what their doing.. \nApple  [fire]  [cloud with rain]  [umbrella with rain drops]  [chart decreasing] ",
+    "pred": "anger",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Google Corona virus isn't a joke, save your money before you lose it all,  [red triangle pointed down]  [prohibited] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla above 550 and  [bear]  s are fucked...",
+    "pred": "anger",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple I repeat someone was waiting to load $95  [face with tears of joy]        .",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Carnival went short at $15.90. Like clock work. \n\nNow we ride this baby down, flip and add profits to 2023 calls.  [rolling on the floor laughing]   ",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla another gap down tomorrow $600 , let it drop  [beaming face with smiling eyes]  [thumbs down] ",
+    "pred": "belief",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla I don\u2019t have power to buy this stock lol but I have question .for example if I buy one tesla stock is count to 5 stock ? Thanks for answer  [folded hands]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Disney  Can anyone here name me a potential 1B or more movie that they have on their slate  for release this year?!?  [thinking face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Boeing We will see 261 pre market, and 279 this week. \n [rocket]            ",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Facebook what if the TREASON where Zuck paid for 400 million of ballet boxes and training is brought up in court. Maybe it\u2019s just a way to reveal their corruption. You have to show the people first.  [winking face]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple I called it, that was the \u201cpits fly, calls die\u201d Apple event on Tuesday  [rolling on the floor laughing] ",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Alibaba few wks ago. Bought at $215. What an idiot. Then went to $180 and still struggling  [disappointed face]",
+    "pred": "depression",
+    "gold": "depression"
+  },
+  {
+    "sent": "Tesla This is going back to the ground AH  [clapping hands]  MARK   MY   WORDS",
+    "pred": "ambiguous",
+    "gold": "optimism"
+  },
+  {
+    "sent": "NVIDIA today is one big doji reversal candle [face with tears of joy]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla bottom yet? No? Going back to sleep then  [sleeping face]",
+    "pred": "disgust",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Netflix Well that didn\u2019t last long.. [face with raised eyebrow] Have no fear it will retest $500 soon..",
+    "pred": "belief",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple I\u2019m out for now!! I don\u2019t think it\u2019ll dip big, but if it does it\u2019ll be nice [red apple]  [money bag]  [sparkles] ",
+    "pred": "ambiguous",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Amazon gooo Amazon  [clapping hands light skin tone]   congratulations to all the bulls in this group",
+    "pred": "amusement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla  [money bag]    [money mouth face]    [bullseye] \n\nMay see $800s at this rate tomorrow",
+    "pred": "belief",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Don't forget what happened last Friday \n\nTesla  [rocket] ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Bank of America Corporation wall street dummies had zero clue that rising bond yields last week were a banks buy signal  [rolling on the floor laughing]",
+    "pred": "amusement",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla this stock never \nNever disappoints  [flexed biceps]     [hundred points]      [rolling on the floor laughing] ",
+    "pred": "excitement",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Amazon all that online tissue  [unamused face]  what more do you want from them!!?",
+    "pred": "belief",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Microsoft Was about to jump in earlier at 166.66 for a quick day trade but was occupied by a meeting at work.  (first time I\u2019m thankful for a meeting being in the way of my day trading)  [thumbs up medium skin tone]",
+    "pred": "optimism",
+    "gold": "belief"
+  },
+  {
+    "sent": "Boeing Damn everyone got Puts so far away from the money and I\u2019m lookin at mine I bought today and like OH Snap [smiling face with sunglasses]",
+    "pred": "optimism",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple \n\nBut it did not fill a 82 dollar gap ...  [face with tears of joy]   ",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple It\u2019s really beautiful. I\u2019m upgrading.  [heart suit]  [green apple]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla what else do you expect from a company heavy debt with barely any profits  [man shrugging light skin tone]",
+    "pred": "anger",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla You forgot about the last and true Greek to your options Robinhood... Omega. Sweet dreams, it may be the last for a long time. We\u2019re here   [trident emblem]  [smiling face with horns] ",
+    "pred": "disgust",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Facebook ZUCK DUMPS AGAIN LOL. BUT KEEP BUYING  [smiling face with smiling eyes]",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Amazon \n\nKing of the ring, no competition to it [thumbs up] ",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Microsoft Best day in at least 2 years for Microsoft [bottle with popping cork]  [balloon]  [confetti ball] !",
+    "pred": "anxiety",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla Could run to $2,000 today, wouldn\u2019t be surprised if we see a quick sell off/profit taking and then bounce for a run to $2,000. Play it safe my friends  [rocket] ",
+    "pred": "belief",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla Elon + arc investment looking at shorts futile efforts  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Microsoft just relax.. its exdiv day. Itll be green soon dont know when  [grinning face with big eyes]  so just chill",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla Who's all been here pre split?  [hand with fingers splayed]",
+    "pred": "belief",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla Sub 300 inbound worst event ever  [ewe]  Getting slaughtered Tendie Timeee!!!",
+    "pred": "panic",
+    "gold": "anger"
+  },
+  {
+    "sent": "Boeing fire sale  [fire]  on grounded MAX planes!!!!  airworthiness not guaranteed!!!   But they are cheap!!!   We got plenty!!!",
+    "pred": "panic",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla soooo it is not heading to $500?  [flushed face]    [grinning squinting face]",
+    "pred": "surprise",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Apple whose still shorting the number 1 tech company in the world bc they closed a couple of stores [clown face]",
+    "pred": "optimism",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple you do realize  [green apple]  has been up 6 straight days since 11/23.",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla bears stop we going to $500 plus  [rocket]   [airplane]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Alibaba \n\nGot in at the low today. [thumbs up] ",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "NVIDIA  all these fking clowns buying lol  [clown face]             this is 200",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Apple Will she run!?  [folded hands]    450 please!!!",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple bears complaining when this is one event to show iPad and iwatch still have two more events lmao  [rolling on the floor laughing]  we booked solid for the rest of the year what you got?",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "JPMorgan i should have shorted this sh*t! now i\u2019m stuck with a cost basis of 89  [rolling on the floor laughing]  [thumbs down dark skin tone]  [fire]",
+    "pred": "anxiety",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla first you guys bought the 5:1 split, and now you are buying the overvalued dip. Funds are loading shares to you while raising price target and you don't even realize.  [pensive face] ",
+    "pred": "anxiety",
+    "gold": "depression"
+  },
+  {
+    "sent": "Tesla sold everything on Monday  [raising hands medium light skin tone]  do the same before it\u2019s too late  [thumbs down light skin tone]",
+    "pred": "amusement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Tesla $443 now, could we see $500 today  [thinking face] ",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla  up in premarket, will be run up more when the market opens, imo,  [thumbs up]  [fire]  ",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla I short this week. Good luck everyone  [thumbs up]",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Boeing Guys we all need to post BEAR post here so Stock can go up tomorrow  [crossed fingers light skin tone] . Thats how auto trading bots work.",
+    "pred": "belief",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla let the Cubs buy those puts  [winking face]  big bear has exit strategy set at a moment's notice news in wings eagles",
+    "pred": "anxiety",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla if you don\u2019t sell you don\u2019t have to pay taxes  [thinking face]",
+    "pred": "confusion",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla imagine being a bull or having calls above 1500  [rolling on the floor laughing]",
+    "pred": "amusement",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla puts here for friday advance  [face with tears of joy]  friday sell of mania",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla  now I gotta wait until earnings in October to sell  [man facepalming]",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Google Run Bulls, because you will be trapped  [rolling on the floor laughing]   [face with hand over mouth] ",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Netflix can I have 5 more drops like that pls!  [beaming face with smiling eyes]  [face with tears of joy]",
+    "pred": "ambiguous",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple what calls are we loading up on yall! [heavy dollar sign]",
+    "pred": "optimism",
+    "gold": "belief"
+  },
+  {
+    "sent": "Disney disney + is a big deal just imagine. they have all of the talents to create the ultimate netflix for kids with amazing cartoons. I see 300$ in 2022. this is an amazing stock for long term investors [light bulb]   [waning gibbous moon]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple Sold all my 117.5 Calls 12/18 here ...  [money bag]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing As Buffett goes price action follows. This flight is going downnnn!  [airplane]   [collision]  [fire]",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple \n\u201c FED won\u2019t let this drop \u201c  [face with hand over mouth] ",
+    "pred": "belief",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing Huge Downgrades!!! Future contracts Cancelled! Going Down Big! [backhand index pointing down]",
+    "pred": "panic",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla Imagine not getting out at $424 [clown face]",
+    "pred": "anxiety",
+    "gold": "panic"
+  },
+  {
+    "sent": "Tesla why do bears think bulls will\nSell eod and bears will hold overnight  [man facepalming dark skin tone] ",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla pump and dump - the electro version  [winking face with tongue]  huge sell off coming....",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Good night Tesla bulls!! To the moon on Monday [money bag]      [clinking glasses]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing BEST stock of the year so far!  [rocket]",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Disney  bad earnings today market opens red tomorrow bears are rich again  [yawning face]",
+    "pred": "depression",
+    "gold": "depression"
+  },
+  {
+    "sent": "Apple  cmon bagholders  it\u2019s time to start crying and sh*tig in your pants  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Disney it\u2019s gonna pop Monday it\u2019s releasing frozen 2 on Disney plus [rocket]   ...",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla I don\u2019t think y\u2019all understand the power of MMs. Well I\u2019m trying to warn you  [man shrugging]  tech bubble about to burst",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Pfizer idk why ud go bearish because Warren Buffet got 136 million in PFE [smiling face with heart eyes]  [kissing face with closed eyes]",
+    "pred": "ambiguous",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla See yall at open when RH start panicking  [smiling face with horns]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Carnival back to 18+ by Friday. Relief money coming! [money bag]   [rocket]    [money mouth face]",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla day 3 of the new economy  [deciduous tree]",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla seriously!! \n it\u2019s like a real Rocket  [rocket]  no jokes it\u2019s REAL!!  [face savoring food]                  ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Alibaba Tact. Thou protest to much  [bear]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Boeing they want to beat it down lower so they can buy in...  [ox]  [chart increasing]   nope... this thing flips like a light switch with pandemic news.. people reading charts like the Bible..",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Microsoft it\u2019s going back down again today ..... remember nothing goes straight up or straighten down ..... Sell and stop u losses while u can  [warning]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla C\u2019mom baby, I miss you at $350  [face with tears of joy] ",
+    "pred": "depression",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla and remember..friday belong to bears..dont hold\" baggers\" [grinning face]  [rolling on the floor laughing]   ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Disney only one direction from here on  [chart increasing]  [money bag]  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla From the SP movement both before and after split, I really think there is a big announcement in works. Hopefully SpaceX merger  [crossed fingers] ",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla I can\u2019t wait for these shorts to get squeezed again  [man facepalming]  y\u2019all have lost so much money. Do you know the definition of insanity??",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Apple I no longer see the ClayTrader. THE CURSE IS LIFTED!  [police car light]  [collision]  [rocket]",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla  Collect easy Premiums daily.  Sell OTM with a 96-98% win ratio.  OTM due worthless.  Light work.  [money bag]  [light bulb]",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla I love the love between bears and bulls on this board  [face with tears of joy]    bears getting burned today tomorrow we enjoy the ride down again  [partying face]",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla I\u2019ll see you guys at 150$ nothing more .  [pig face]  stock",
+    "pred": "anxiety",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Netflix $347 right now, on track for a $352 opens and $370 close  [thinking face] ",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Apple Futures will be in that DEEP DEEP tonight  [drop of blood]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Carnival  [four leaf clover]  Stay Strong  Target $18.00  [rocket]",
+    "pred": "belief",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Home Depot resistance @ $271 support @ $270 bulls may give up the day  [nerd face]  [bear]",
+    "pred": "optimism",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "NVIDIA Every earnings this stock drops.  [man facepalming light skin tone]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla GOOD MORNING TO ALL TESLA BULLS!!!! The great Sleepy Joe has provided us with another buying opportunity!!!!!!!!  [red heart]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Fridayy EOM: bull run on open  [right arrow]  trades closing for the month! Puts ready on highs, calls ready down below",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Boeing so glad I joined the BA yesterday morning  [thumbs up]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Tesla told you they won\u2019t make money for 3 years [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla Jim Chanos scratching his right now [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple cathie picking up over 400k shares today in ARK.   [brain]",
+    "pred": "optimism",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Amazon lets just go ahead and hit over 2700 tomorrow  [face blowing a kiss]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Facebook more expenses for more profit later on  [money bag]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla How much will these be worth at open  [star struck]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla shorts are not having much luck  [rolling on the floor laughing]  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Alibaba lmao, that doji. Upward we go!  [rocket]   ",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Johnson & Johnson down down down this stock will go see y\u2019all at $145 tomorrow morning  [crossed fingers medium light skin tone]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla thank you shorts for every single penny  [folded hands]  [heart suit]  [kiss mark]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Boeing tonigh red day in Germani market too . what prices do u think Ba tmr ???? [pensive face]",
+    "pred": "depression",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Amazon most people on here should be diagnosed with a bipolar disorder. Y\u2019all are wild [face with tears of joy]",
+    "pred": "panic",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple where are the bears now  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla please push it back down 775 , [clapping hands]  [beaming face with smiling eyes] ",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple just hold that\u2019s another  10 million people to buy up shares  [money bag]  [face with tears of joy]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple - And that\u2019s what I call a bounce.  [up right arrow]  [red apple]",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla Elon is fcking his own investors now  [clown face]",
+    "pred": "panic",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Pfizer Just entered at 42.14  [beaming face with smiling eyes]",
+    "pred": "disgust",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Disney Glad I didn't hold my puts. Excited to reenter by Friday  [grinning face] . No way this turns out profitable.",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "PayPal Back Over $120+ where this belongs  [money bag]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Disney going green put my puts up 10 percent  [rolling on the floor laughing]",
+    "pred": "depression",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla i swear if you dont break 800, my robinhood account will be distroyed... my calls will be destroyed...  [pensive face] ",
+    "pred": "panic",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla S3XY time baby good bye shorts last chance [cactus]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Pfizer THIS IS ABOUT TO BLOOOOOOOOOOOOOOWWWWWWWWWWWWWWW [double exclamation mark]         [bomb]       [firecracker]      [fire]      [rocket]       [clapping hands]       [flexed biceps]      [money bag]       [money with wings]              [bank]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple cheers to whoever bought my put in the am.  [man facepalming light skin tone]  opex is chopex today. See you all Monday",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple Those $290 calls I bought at $6.40 on April 20th have reached high of $15.15 and currently trading at $13.80  [fire]",
+    "pred": "optimism",
+    "gold": "surprise"
+  },
+  {
+    "sent": "Tesla bro wtf [pouting face]  [face with symbols on mouth]  RH sold my shares automatically by itself, I never even placed an order to sell. I\u2019m officially pulling my money out of this trash brokerage and moving to another.",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla \n\nCopy  [cat]  Q2 or better $1200",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple who else picking up the new IPhone when it releases? [fire]",
+    "pred": "confusion",
+    "gold": "belief"
+  },
+  {
+    "sent": "Limit order kicked in and I shorted another small odd lot of Tesla stock. Nice to have some cash again \u2014 we'll see how long *that* lasts.  [smiling face]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Markets turning green. This could run  [rocket]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla the market is giving away money rn and bears refuse it. They prefer the path of greatest resistance.  [man shrugging medium skin tone]",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla launch pad set for next week.   [woman dancing light skin tone]  [rocket]  [squid]",
+    "pred": "excitement",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Airbnb shoutout to William Blair who got me 100 shares at $68\n\nI will be selling at the open though  [face with tears of joy] ",
+    "pred": "anxiety",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla $1500 tomorrow  [flexed biceps] \n\nooh wait markets closed.\n\nWell... welll... ITS STILL GONNA BE $1500          [rocket]             [face with tears of joy]   ",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Apple Up 4.06, last .400+ hitter Ted Williams, who hit .406 [baseball]    ",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla Does anyone see this breaking $1675 premarket and running to $1800 by Friday?  [face with tears of joy]  [grinning face with sweat]  [rolling on the floor laughing] . Silly foookn bears.",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla bullies where are youuuuuu? Lol  [face with tears of joy]  I don\u2019t see any around",
+    "pred": "disgust",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple Top Top Insiders at Apple  [red apple]  sold $29 million worth of stock at $119 to $116 highs .. before Earnings \n\nDoesn\u2019t this concern you when TOP insiders are jumping Apple ship?",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Pfizer lol at  [bear] s who thought this has no legs. Over 5% today on the power of pure hype again! Just wait until news. Your puts are worthless.",
+    "pred": "anger",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Disney Sports are looking grim for this year. ESPN owned by Disney. Covid running wild in Florida and no movies being produced. Seems like a great buy  [thumbs down light skin tone]",
+    "pred": "optimism",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Amazon Corona virus will hit the revenue so bad,\nJust sell before you lose all your money  [red triangle pointed down]  [prohibited] ",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple with out the bears I couldn\u2019t of got the deal i wanted With that said  thanks  [money bag]  [zany face]  [grinning squinting face]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Exxon Mobil \nTo all the Bulls trying to outweigh hope against the facts right now  [face with tears of joy] .....",
+    "pred": "ambiguous",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Visa told you guys but didnt listen  [rolling on the floor laughing]  [winking face with tongue]  [money bag]",
+    "pred": "amusement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla calm down bears it\u2019s not tomm morning yet\n\nIf your lucky maybe your bank is closed and won\u2019t margin call!\n [face with tears of joy] ",
+    "pred": "ambiguous",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Apple buy the dip. This is the lowest before the earnings  [rocket]",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla how many times it has been trying to hit the ceiling  and failed and suddenly gave up  [grinning squinting face]",
+    "pred": "disgust",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Amazon all the best bulls , we gonna see atleast 3500 soon .... we are with amazon  [flexed biceps] ",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Boeing about to explode  [police car light] \nKeep shorting please",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Amazon 1670 to 2790 in 6 month, this bulls are complaining.. [face with tears of joy]  this should atleast consolidate around 2400 which by any means best rate of return",
+    "pred": "anxiety",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "PayPal - New high of day!  [shark]",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla \u201cjust keep averaging down\u201d \u201cwill you tell your grandkids you sold cause you were to pussy?\u201d Idiots  [rolling on the floor laughing]",
+    "pred": "disgust",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Amazon Short of 2450+ working as charm  [relieved face]",
+    "pred": "belief",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Berkshire Hathaway Soo glad I built a good position in this  [smiling face with smiling eyes]  Time for payback",
+    "pred": "optimism",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Apple Getting closer and closer to where the Gap Down will continue to Gap Down on top of that Gap Down!!  [bear]  [red apple]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla 280 next leg down !!! You guys think insider sell 15 000k shares if he knows There is more to come?! Bulls are 2 funny  [partying face]  [clinking glasses]  [collision]",
+    "pred": "excitement",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Alibaba gif bless Baba and it\u2019s investors. Wake up Jack! You need to learn politics along with business  [grinning face with big eyes]",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing best decision of my life (aside from sleeping with MGK)  [rocket]",
+    "pred": "excitement",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing alright, here comes the real grand finale!  [kitchen knife]  #ThereWillBeBlood",
+    "pred": "excitement",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla next week will be blood  [drop of blood]",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Facebook you bought puts on the 30-minute dip because you're going to outsmart the trend [thinking face]  [drooling face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Microsoft buy at break above the blue line. TTM sqz alert  [police car light]  Patience... B/O is coming. PT=$170",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla . Biggest Baddest Event in the world. BATTERY DAY. should have been called battery hour [grinning squinting face] . all this time i thought the entire day would be dedicated to talking about batteries, from 8 am to 8 pm. but i guess not",
+    "pred": "disgust",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Best case scenario would be a gap and open > $462  [folded hands medium skin tone]  Tesla",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Boeing trapped in fake pump, FAA thinks not confirmed. [red triangle pointed down]    ",
+    "pred": "disgust",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Amazon bezos selling is part of a planned sale 10b-5 plan. Not even a blip on the radar to investors, and this will outperform NASDAQ by 1% again tomorrow  [flexed biceps medium light skin tone]   ",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Microsoft this is awesome. Literally no one will be talking about the corona virus in a month and the market will be back and I\u2019ll of made so much money from buying low  [money bag]   [yen banknote]",
+    "pred": "belief",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Microsoft  [face with tears of joy]  MSFT at this point will be below $190 because ER will have a lower guidance guaranteed!! Buy put contracts and make more money ;))",
+    "pred": "anxiety",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Apple ONE  THIRTY  FIVE  on the dot...  [rolling on the floor laughing]  [face with tears of joy]    [flexed biceps]  [green apple]   [money bag]   [money with wings]   [money mouth face]    Excellent...",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Carnival  [pile of poo]  can only float for so long ...",
+    "pred": "anger",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla ok you bears can go back to your graves now  [face with tears of joy]",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Disney lost the 50 at 105.16  [eyes]",
+    "pred": "depression",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Tesla A complete beast. Will be back to 2k within 5 years. Easiest ROI ever  [smiling face with open hands]",
+    "pred": "optimism",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla This stock is overvalued. The Iranian rial is probably worth more.  [face with tears of joy]  Tesla should make its own currency  [yen banknote]  it would probably be worthless though. Elon is a joke",
+    "pred": "anxiety",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla \nGood news... now bears can get help when they have a breakdown.. if they own a Tesla  [beaming face with smiling eyes] ",
+    "pred": "disgust",
+    "gold": "disgust"
+  },
+  {
+    "sent": "Tesla behaving like a slow-rising penny stock with the exception that all options are printing like the U.S. Mint  [candy]   [printer]  [money with wings]     [poultry leg]",
+    "pred": "anxiety",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Apple buy more puts when others are fearful.  [thumbs up medium light skin tone]  put option April 3rd",
+    "pred": "anxiety",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla Hold until battery day  [clown face]    That you all 114k record day for me",
+    "pred": "anxiety",
+    "gold": "belief"
+  },
+  {
+    "sent": "Microsoft 185 later today around 2, 190 this friday  [rocket] ",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Tesla might need another split next year  [rolling on the floor laughing]",
+    "pred": "optimism",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Apple look how its doing during lunch  [thinking face]  [money mouth face]",
+    "pred": "confusion",
+    "gold": "confusion"
+  },
+  {
+    "sent": "Tesla It's not Tesla Motors. It's Planet  [globe showing Asia Australia]  Tesla  [chart increasing with yen]  [money with wings]",
+    "pred": "surprise",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Amazon Our members celebrating from our 2/21 $2000C alert  [partying face]",
+    "pred": "amusement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Tesla only think that can stop our momentum, is a credit aissie downgrade that usually comes out of nowhere, if not 900+ tomorrow [smiling face with open hands]     ",
+    "pred": "belief",
+    "gold": "optimism"
+  },
+  {
+    "sent": "Tesla i think the glory days for this pig are over.  See you <200 by March.  \nSorry Elon fanboys.  Need to do a little research and understand valuations and hype.   [see no evil monkey]      [monkey]  [clown face] ",
+    "pred": "anger",
+    "gold": "anxiety"
+  },
+  {
+    "sent": "Pfizer I got a 37.5p guys and I\u2019m gonna use my first bear tag  [zany face]  [face with tears of joy]",
+    "pred": "ambiguous",
+    "gold": "ambiguous"
+  },
+  {
+    "sent": "Boeing very good profit today  [thumbs up] \nI\u2019m ready for tomorrow!\nLet\u2019s break the $200",
+    "pred": "optimism",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Tesla Will look to get back in on Monday! MOON coming up [rocket]  [hundred points]",
+    "pred": "excitement",
+    "gold": "belief"
+  },
+  {
+    "sent": "Google Closed scalp on that initial pop at $5.30 = +$280 gain  [chart increasing]",
+    "pred": "belief",
+    "gold": "belief"
+  },
+  {
+    "sent": "Alibaba if you bought yesterday, you are XXX. if you bought today, you are XXXer!!! Judging from the charts, we are likely to see bigger declines next week and possibly 7 days of bear run.  [cow face]  =  [hamburger] ",
+    "pred": "anxiety",
+    "gold": "anger"
+  },
+  {
+    "sent": "Tesla Imagine stock spikes to $700 after this tweet [face with tears of joy]  His stock is already landed on the mars and on its way to come back to earth. Mission is completed",
+    "pred": "disgust",
+    "gold": "excitement"
+  },
+  {
+    "sent": "Boeing this is becoming a day traders dream stock.  So easy with This pumper dumper  [smiling face with sunglasses]  [thumbs up] . Rinse and repeat",
+    "pred": "excitement",
+    "gold": "amusement"
+  },
+  {
+    "sent": "Microsoft 9/16/2022 210c x6\nBring this bish back to all time highs this week  [money mouth face]  [folded hands medium light skin tone]  [crystal ball] ",
+    "pred": "belief",
+    "gold": "optimism"
+  }
+]
