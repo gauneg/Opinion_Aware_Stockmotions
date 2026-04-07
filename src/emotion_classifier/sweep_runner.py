@@ -1,34 +1,28 @@
 import wandb 
-from classify_param_search import train
+from hyperparam_searcher.gat_cat_fusion_baseline import train
+import os
+import argparse
+from sweep_configs import sweep_config_gnn_attn, sweep_config_gnn_gate, sweep_config_gnn_attn_gate
+parser = argparse.ArgumentParser(description="input args")
+parser.add_argument('--sconfig', help="gate|attn_gate")
+parser.add_argument('--cuda', help="visible device")
 
-sweep_config = {
-    'method': 'bayes', # 'grid', 'random', or 'bayes'
-    'metric': {
-        'name': 'max_macro_f1',
-        'goal': 'maximize'   
-    },
-    'parameters': {
-        'learning_rate': {
-            'distribution': 'log_uniform_values',
-            'min': 1e-6,
-            'max': 5e-4
-        },
-        'batch_size': {
-            'values': [8, 16, 32, 64]
-        },
-        'epochs': {
-            'value': 50 # Constant value
-        }
-    },
-    "early_terminate": {
-        "type": "hyperband",
-        "min_iter": 10
-    }
+args = parser.parse_args()
+cuda_device = args.cuda
+sweep_conf_k = args.sconfig
+os.environ['CUDA_VISIBLE_DEVICES']=cuda_device
+os.environ['CUDA_LAUNCH_BLOCKING'] = "1"
+
+
+sweep_config_dict = {
+    'gate': sweep_config_gnn_gate,
+    'attn_gate': sweep_config_gnn_attn_gate
 }
 
+sweep_config = sweep_config_dict[sweep_conf_k]
 def main():
-    sweep_id = wandb.sweep(sweep=sweep_config, project="fin-emo(bert)")
-    wandb.agent(sweep_id, function=train, count=25)
+    sweep_id = wandb.sweep(sweep=sweep_config, project=f"fin-emo-gnn-{sweep_conf_k}(roberta)")
+    wandb.agent(sweep_id, function=train, count=64)
 
 if __name__=='__main__':
     main()
