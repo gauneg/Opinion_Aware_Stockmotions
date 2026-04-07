@@ -19,10 +19,11 @@ from sklearn.metrics import classification_report
 # In[2]:
 
 BS = 32
-LR = 0.00000131025717237903
+LR = 0.00019032577702370697
 EPOCHS = 84
 
-model_name = 'FacebookAI/roberta-base'
+# model_name = 'FacebookAI/roberta-base'
+model_name = "google-bert/bert-base-uncased"
 tokenizer = AutoTokenizer.from_pretrained(model_name)
 model = AutoModelForSequenceClassification.from_pretrained(model_name, num_labels=12)
 
