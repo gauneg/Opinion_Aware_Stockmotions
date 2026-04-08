@@ -21,22 +21,25 @@ with open('../../datasets/resources/lab2id.json', 'r') as f:
     lab2id = json.load(f)
 
 
-BS = 16 # 8
-LR = 0.00000978499696430675 #0.00000368715526086347
-EPOCHS = 64
+BS = 16#64 # 8
+LR = 0.00003900919522860286#0.00000368715526086347
+EPOCHS = 84
+MODEL_NAME = 'FacebookAI/roberta-base'
+
+MODEL_PATH = "../models/fin_emotions/roberta-base-attn_w_gate-3.900919522860286e-05-16-84/checkpoint.pt"
 
 # model_path = "../models/fin_emotions/bert-base-uncased-0.00019032577702370697-32-64"
-tokenizer = AutoTokenizer.from_pretrained('FacebookAI/roberta-base')
+tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
 # model = AutoModelForSequenceClassification.from_pretrained(model_path, num_labels=12)
 
-checkpoint = torch.load("../models/fin_emotions/roberta-base-attn-9.78499696430675e-06-16-64/checkpoint.pt", map_location=device)
+checkpoint = torch.load(MODEL_PATH, map_location=device)
 
 
 test_dataset = StockemoDataset(test_datalist, tokenizer, lab2id)
 test_dataloader = DataLoader(test_dataset, batch_sampler=GraphSizeSampler(test_dataset, BS), collate_fn=collate_fn)
+modtype = checkpoint['config']['fuse_type']
 
-
-mod = "roberta-base-gnn-attn"
+mod = f"roberta-base-gnn-{modtype}"
 runame = f"{mod}-test-{LR}-{BS}-{EPOCHS}"
 wandb.init(
     # set the wandb project where this run will be logged

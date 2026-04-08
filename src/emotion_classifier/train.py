@@ -20,19 +20,19 @@ from sklearn.metrics import classification_report
 
 # In[2]:
 
-BS = 32 # 8
-LR = 0.00000895260514783338#0.00000368715526086347
-EPOCHS = 64
+BS = 16#64 # 8
+LR = 0.00003900919522860286#0.00000368715526086347
+EPOCHS = 84
 MODEL_NAME = 'FacebookAI/roberta-base'
 
 config = {
         'model_name': MODEL_NAME,
         'embedder_d': 768,
-        'GNN_out_d_h': (128, 6), # (96, 8)
+        'GNN_out_d_h': (192, 4),#(384, 2),#(128, 6), # (96, 8)
         'n_class': 12,
         'lr': LR,
         'epochs': EPOCHS,
-        'fuse_type': 'proj_attn', #'gated', #gated
+        'fuse_type': "attn_w_gate",# 'cat', #'gated', #gated
         'alpha_res':0.5 #0.75
         }
 

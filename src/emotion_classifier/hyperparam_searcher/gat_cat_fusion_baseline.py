@@ -56,7 +56,8 @@ def train():
         LR = config.learning_rate
         FUSE_TYPE = config.fuse_type
         ALPHA_RES = config.alpha_res
-        model_name = 'FacebookAI/roberta-base'
+        # model_name = 'FacebookAI/roberta-base'
+        model_name = "google-bert/bert-base-uncased"
         
         model_config = {
         'model_name': model_name,
@@ -78,7 +79,19 @@ def train():
 
 
         gpu_keys = ['input_ids', 'attention_masks', 'emotions']
-        optimizer = AdamW(model_gnn.parameters(), lr=LR)
+        # optimizer = AdamW(model_gnn.parameters(), lr=LR)
+
+        optimizer = torch.optim.AdamW([
+            # 1. The Pre-trained PLM (Very low learning rate)
+            {'params': model_gnn.token_embedder.parameters(), 'lr': LR},
+            
+            # 2. The freshly initialized GNN and Dense layers (Higher learning rate)
+            {'params': model_gnn.graph_layer.parameters(), 'lr': 1e-3},
+            {'params': model_gnn.fusion.parameters(), 'lr': 1e-3},
+            {'params': model_gnn.dense_network.parameters(), 'lr': 1e-3},
+            {'params': model_gnn.cls_layer.parameters(), 'lr': 1e-3}
+        ], weight_decay=0.01)
+
         total_steps = len(train_dataloader) * EPOCHS
         warmup_steps = int(total_steps * 0.1) # 10% warmup
         scheduler = get_linear_schedule_with_warmup(
