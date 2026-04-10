@@ -74,10 +74,11 @@ class ConcatFusion(torch.nn.Module):
     
 
 class AttnWGateFusion(torch.nn.Module):
+    #for Bert - 
     def __init__(self, d):
         super(AttnWGateFusion, self).__init__()
-        self.attn = CrossAttentionProj(d)
-        self.fuse_gate = BiggerGatedFusion(d)
+        self.attn = CrossAttention(d)
+        self.fuse_gate = GatedFusion(d)
     
     def forward(self, pool_x, graph_x):
         attn_output = self.attn(pool_x, graph_x)
