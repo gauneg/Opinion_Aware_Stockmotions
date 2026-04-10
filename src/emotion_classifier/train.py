@@ -20,21 +20,22 @@ from sklearn.metrics import classification_report
 
 # In[2]:
 
-BS = 8#64 # 8
-LR = 0.000011008089888015571#0.00001939958779817519#0.00003900919522860286#0.00000368715526086347
+BS = 32#64 # 8
+LR = 0.00002154215464839759
+     
 EPOCHS = 84
-# MODEL_NAME = 'FacebookAI/roberta-base'
-MODEL_NAME = "google-bert/bert-base-uncased"
+MODEL_NAME = 'FacebookAI/roberta-base'
+# MODEL_NAME = "google-bert/bert-base-uncased"
 
 config = {
         'model_name': MODEL_NAME,
         'embedder_d': 768,
-        'GNN_out_d_h': (256, 3),#(384, 2),#(128, 6), # (96, 8)
+        'GNN_out_d_h': (384, 2),#(384, 2),#(128, 6), # (96, 8)
         'n_class': 12,
         'lr': LR,
         'epochs': EPOCHS,
         'fuse_type': "gated",#"attn",#"cat",#"attn_w_gate",
-        'alpha_res':0.75#0.25#0.75
+        'alpha_res': 0.25 #0.75
         }
 
 
@@ -85,7 +86,7 @@ scheduler = get_linear_schedule_with_warmup(
 
 mod = MODEL_NAME.split("/")[-1]
 ftype = config['fuse_type']
-runame = f"{mod}-{ftype}-{LR}-{BS}-{EPOCHS}"
+runame = f"v2_{mod}-{ftype}-{LR}-{BS}-{EPOCHS}"
 wandb.init(
     # set the wandb project where this run will be logged
     project="finance_emo",
@@ -153,4 +154,3 @@ for epoch in range(EPOCHS):
                 "model_state": model.state_dict(),
                 "config": config,   # dict or dataclass → convert to dict
             }, f"{model_savepath}/checkpoint.pt")
-# %%
