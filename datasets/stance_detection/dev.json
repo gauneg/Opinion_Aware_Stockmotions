@@ -1,0 +1,802 @@
+[
+  {
+    "ID":1,
+    "Target":"Hillary Clinton",
+    "Tweet":"@tedcruz And, #HandOverTheServer she wiped clean + 30k deleted emails, explains dereliction of duty\/lies re #Benghazi,etc #tcot #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":2,
+    "Target":"Hillary Clinton",
+    "Tweet":"Hillary is our best choice if we truly want to continue being a progressive nation. #Ohio #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":3,
+    "Target":"Hillary Clinton",
+    "Tweet":"@TheView I think our country is ready for a female pres, it can't ever be Hillary #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":4,
+    "Target":"Hillary Clinton",
+    "Tweet":"I just gave an unhealthy amount of my hard-earned money away to the big gov't & untrustworthy IRS. #WhyImNotVotingForHillary #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":5,
+    "Target":"Hillary Clinton",
+    "Tweet":"@PortiaABoulger Thank you for adding me to your list #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"NO ONE",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":6,
+    "Target":"Hillary Clinton",
+    "Tweet":"Hillary can not win. Here's hoping the Dems offer a real candidate like Warren. #Warren2016 #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":7,
+    "Target":"Hillary Clinton",
+    "Tweet":"Respect FOR the law and respect BY the law Yes, needed desperately.  #BaltimoreRiots #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":8,
+    "Target":"Hillary Clinton",
+    "Tweet":"I don't want to be appointed to an Ambassador post. #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":9,
+    "Target":"Hillary Clinton",
+    "Tweet":"#StopHillary2016 @HillaryClinton if there was a woman with integrity and honesty I would vote for such as woman president, NO #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":10,
+    "Target":"Hillary Clinton",
+    "Tweet":"@HillaryClinton End lawless #ClintonFoundation. Jail Butcher of #Benghazi. #Arrest rapist #BillClinton. #HillaryClinton #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":11,
+    "Target":"Hillary Clinton",
+    "Tweet":"Use your brain, keep Hillary out of the White House.Clinton2016 #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":12,
+    "Target":"Hillary Clinton",
+    "Tweet":"@HillaryClinton Hillary pandering with her logo. #ClintonFoundationscandal #ClintonCash #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":13,
+    "Target":"Hillary Clinton",
+    "Tweet":"@readyforHRC @HillaryClinton #HillaryClinton, the US presidency is a testament to the success of #women their role in the world #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":14,
+    "Target":"Hillary Clinton",
+    "Tweet":"@CiaraAntaya cuz you know I'm such a feminist  #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEITHER"
+  },
+  {
+    "ID":15,
+    "Target":"Hillary Clinton",
+    "Tweet":"2 million bogus followers on Twitter @HillaryClinton #WhyImNotVotingForHillary #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":16,
+    "Target":"Hillary Clinton",
+    "Tweet":"@lindasuhler : My name is Rebecca and my grandmother immigrated to Sunnybrook Farm. @twitchyteam #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"NO ONE",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":17,
+    "Target":"Hillary Clinton",
+    "Tweet":"Where's the campaign store is the real question? I am ready to buy some Hillary gear #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":18,
+    "Target":"Hillary Clinton",
+    "Tweet":"It's a miracle, suddenly #Democrats don't mind having someone who voted for war. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":19,
+    "Target":"Hillary Clinton",
+    "Tweet":"@smileitsalicia @greekgummybear2 now i can live in peace #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"NO ONE",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":20,
+    "Target":"Hillary Clinton",
+    "Tweet":"Hillary doesn't want to put anyone in prison anymore. Obviously worried about her own future. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":21,
+    "Target":"Hillary Clinton",
+    "Tweet":"The only way I support Hillary was if Elizabeth Warren ran or Karl Marx was running #2016 #Clinton2016 #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":22,
+    "Target":"Hillary Clinton",
+    "Tweet":"@HomeOfUncleSam @ScotsFyre @RWNutjob1 @SA_Hartdegen She's too old to understand the internet...that she can be fact checked. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":23,
+    "Target":"Hillary Clinton",
+    "Tweet":"Because Communist Breadlines are not my thing! #NoHillary #WhyImNotVotingForHillary #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":24,
+    "Target":"Hillary Clinton",
+    "Tweet":"@HillaryClinton bad wife, bad role model for women, bad lawyer, bad First Lady, bad Senator, horrible Secretary of State. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":25,
+    "Target":"Hillary Clinton",
+    "Tweet":"Everything Hillary touches ends up being a scam, a lie, a cover-up, or a failure. William L. Just who we want as president. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":26,
+    "Target":"Hillary Clinton",
+    "Tweet":"Yes HRC subject 2 dbl standard Smh Come on @billclinton @HillaryClinton U Knew @ClintonFdn Donations Would b Scrutinized; Spun! #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":27,
+    "Target":"Hillary Clinton",
+    "Tweet":"#Hillary to stop for #pizza today to garner the #Italian vote. #MSM is worthless. #libertynothillary #HillNo #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":28,
+    "Target":"Hillary Clinton",
+    "Tweet":"I want America to great again #WhyImNotVotingForHillary #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":29,
+    "Target":"Hillary Clinton",
+    "Tweet":"March 8, 2016 Ohio is holding our Primaries! The date is subject to change. #Ohio #OurChampion #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"NO ONE",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":30,
+    "Target":"Hillary Clinton",
+    "Tweet":"@RIGHTZONE @WethePeoplePets Let's hope the VOTERS remember! #HillNo #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":31,
+    "Target":"Hillary Clinton",
+    "Tweet":"Hillary Clinton has not driven a car since 1996. #clintonfakerealityshow #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":32,
+    "Target":"Hillary Clinton",
+    "Tweet":"@NaughtyBeyotch @TheRealMadman23  Don't care for #Fiorina, but it seems she taking the #sexist gut punches by the #media. #MSM #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":33,
+    "Target":"Hillary Clinton",
+    "Tweet":"@FoxNews @marthamaccallum @BillHemmer whose the opportunist now, #NoHillary2016 #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":34,
+    "Target":"Hillary Clinton",
+    "Tweet":"@HillaryClinton @WomenintheWorld we need to re-establish a #global system dominated by love and affection have #moral_humane RT #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":35,
+    "Target":"Hillary Clinton",
+    "Tweet":"#Hillary is as transparent as a brick wall #LibertyNotHillary #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":36,
+    "Target":"Hillary Clinton",
+    "Tweet":"@WSJ . Clinton Foundation to keep accepting bribes from foreign governments #WhyImNotVotingForHillary #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":37,
+    "Target":"Hillary Clinton",
+    "Tweet":"@josephbenning I agree, these are better than what you had before, like a severe cold is better than pneumonia. Good luck. #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEITHER"
+  },
+  {
+    "ID":38,
+    "Target":"Hillary Clinton",
+    "Tweet":"What are you afraid of @HillaryClinton? If you can't answer questions from the press, why do we want you as POTUS #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":39,
+    "Target":"Hillary Clinton",
+    "Tweet":"Sorry, Hillary's new normal folk image doesn't take away from Behgnazi & her 0 foreign policy successes as Secretary of State. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":40,
+    "Target":"Hillary Clinton",
+    "Tweet":"CEO pay the target for 2016 election. From someone who makes more than most CEO's but you drank the Kool-Aid. #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":41,
+    "Target":"Hillary Clinton",
+    "Tweet":"@NBCNews including repealing the first amendment. Way to go #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":42,
+    "Target":"Hillary Clinton",
+    "Tweet":"@NBCNews Stop promoting @HillaryClinton. She is a liar. Just like her impeached husband. #WakeUpAmerica  #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":43,
+    "Target":"Hillary Clinton",
+    "Tweet":"Lets take back our country! Whos with me? No more Democrats!2016 #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":44,
+    "Target":"Hillary Clinton",
+    "Tweet":"RT @AnthonyCumia: If Hillary IS elected, I have my transition team together to smoothly move me from a racist to a sexist. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":45,
+    "Target":"Hillary Clinton",
+    "Tweet":"I'm #ThatChampion who got kicked off the #Watergate team due to misconduct.  #tcot #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":46,
+    "Target":"Hillary Clinton",
+    "Tweet":".@HillaryClinton is a droid & someone's programmed her to say things - thinks she doesn't have to WORK to win so she ISN'T! #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":47,
+    "Target":"Hillary Clinton",
+    "Tweet":"@JVollmer08 @HillaryforIA #freedom_justice_equality_education for innovation and development to make #happy_life i Utopia #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":48,
+    "Target":"Hillary Clinton",
+    "Tweet":"Probably not perfect for everyone--which I think is great. But this is the beginning of a conversation. #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"NO ONE",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":49,
+    "Target":"Hillary Clinton",
+    "Tweet":"I'm on the edge of my seat to start volunteering for @HillaryClinton 's presidential campaign!  So excited!!  #cantwait #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":50,
+    "Target":"Hillary Clinton",
+    "Tweet":"RT @FutureTXLeader: Is everyone in #ElPaso #Texas ready for president #MarcoRubio #UTEP #NewAmericanCentury #2016 #Future #Rub... #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"OTHER",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":51,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Just laid down the law on abortion in my bioethics class. #Catholic #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":52,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@tooprettyclub Are you OK with #GOP males telling you what you can and can't do with your own body? #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":53,
+    "Target":"Legalization of Abortion",
+    "Tweet":"If you don't want your kid, put it up for adoption. #sorrynotsorry #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":54,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@RedAlert -there should be a \"stigma\" to butchering pre-born children - its a horrendous crime against humanity.  #murder #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":55,
+    "Target":"Legalization of Abortion",
+    "Tweet":"But isn't that the problem then. Not enough faith. #gaystapo #socialism #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":56,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Life is our first and most basic human right. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":57,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Rise & Shine its a new day & you're alive. Thank God 4 another day of precious life. #Christian #Catholic #TeamJesus #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":58,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Lmao my school thinks giving women the right to an abortion is against feminism. They don't know feminism #wtf #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":59,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@AsaSoltan putting abortion in with choices for women just won my heart over. Yaaaaaas! #shahs #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":60,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Last meeting of the year tonight! 7:00 pm in Case Hall room 334A. Come one come all! Pizza and pop will be provided! #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"NO ONE",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":61,
+    "Target":"Legalization of Abortion",
+    "Tweet":"FACT: 17% of today's population is equivalent to residents in New York, Florida, and Pennsylvania.  Where's the outrage for this?  #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":62,
+    "Target":"Legalization of Abortion",
+    "Tweet":"They say God isn't listening? Just look at that radar today. #prayfornepal #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":63,
+    "Target":"Legalization of Abortion",
+    "Tweet":"If you believe in its power; then pray. #Nepal #Baltimore #ISIS #Kenya #GenderChange #Injustice #Slavery #Racism #MiddleEast #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":64,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Planned Parenthood lines its pockets while sacrificing women and children in need at the altar of abortion. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":65,
+    "Target":"Legalization of Abortion",
+    "Tweet":"It is not progressive to try to resolve problems by eliminating a human life. - #PopeFrancis #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":66,
+    "Target":"Legalization of Abortion",
+    "Tweet":"RT @TheKeyisPrayer: \"No law can give me the right to do what is wrong.\"  -Abraham Lincoln #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEITHER"
+  },
+  {
+    "ID":67,
+    "Target":"Legalization of Abortion",
+    "Tweet":"We live in a world where people care more about religious rights than consent & reproductive rights.... #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":68,
+    "Target":"Legalization of Abortion",
+    "Tweet":"we remind ourselves that love means to be willing to give until it hurts - Mother Teresa #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"OTHER",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":69,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Life, what a beautiful choice. Adoption. Not abortion. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":70,
+    "Target":"Legalization of Abortion",
+    "Tweet":"My teacher today basically said that embroyo's are nothing but skin + blood & that abortion was fine. #smartlady #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":71,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@ShowTruth Keeping pregnant people safe is a great reason for abortion, though. #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":72,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@rosaryrevival When we #PrayTheRosary lest we forget to #Prayforpersecutedchurch #PrayForIsrael #PrayForUkraine #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":73,
+    "Target":"Legalization of Abortion",
+    "Tweet":"#cogar @RefCom_ie get more #questions on #d #ballott! #ireland's #dail is stuck. We'll #help! #drugswar #landwar #etc. #tanks #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":74,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Yep. RT: \"Defunding PP won't mean fewer abortions. It will mean more dead women. #prochoice\" #1in3 #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":75,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@mrprolife You would force a woman to risk her health, sanity, and life, to continue a doomed pregnancy. Against her will. No. #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":76,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Whether someone wants to have children or not should be completely up to the person carrying that pregnancy... #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":77,
+    "Target":"Legalization of Abortion",
+    "Tweet":"I will agree to gay marriage if you agree to pro-life and then adopt babies that would have been aborted. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":78,
+    "Target":"Legalization of Abortion",
+    "Tweet":"On Manila TV,Monday: #Pacquiao appeals to @IndonesiaPresident -don't execute #MaryJaneVeloso #deathRow #drugTrafficking #Christian #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":79,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Too far? Sorry so is he #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":80,
+    "Target":"Legalization of Abortion",
+    "Tweet":"I watched #AfterTiller and it gave me a whole new perspective on a woman's right to choose. #womensRights #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":81,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@explicit0ceans I don't either. Why would you want to make people have kids? Esp when they're not prepared? Makes no sense. #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":82,
+    "Target":"Legalization of Abortion",
+    "Tweet":"True progressives work toward greater inclusion and protections for the marginalized. Standing up for the unborn is progressive! #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":83,
+    "Target":"Legalization of Abortion",
+    "Tweet":"MT @ProLifePolitics- Senate vote on SC Pain-Capable Unborn Child Protection Act could come as early as Wed. Contact your senators! #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":84,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Equal pay for equal work? YES. Freedom from the fear of rape and sexual objectification? YES. The 'right' to abort? NO. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":85,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@explicit0ceans whoa whoa whoa. I don't care about you having sex, but when you're pregnant, there's another life involved. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":86,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Today I am grateful to have the right to control my body without govt influence. #antichoice leaders want to stop this. #abvote #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":87,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Sadly, most health insurance plans don't cover abortions, so the price can be quite high.... #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":88,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@Britt_Ghiroli @mboyle1 But the Mayor of Baltimore said to give rioters to rioters. #BlackLivesMatter #Except2Democrats #Sanger #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":89,
+    "Target":"Legalization of Abortion",
+    "Tweet":"It is so much fun having younger friends who are expecting babies. #beentheredonethat #chooselife #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":90,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Why is it illegal to kill an unhatched eagle egg but its legal to kill an unborn human baby?isright #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":91,
+    "Target":"Legalization of Abortion",
+    "Tweet":"I refuse to let people like you shame and insult women for accessing healthcare. Sorry. Just no.  #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":92,
+    "Target":"Legalization of Abortion",
+    "Tweet":"pro-life? no you're more pro-birth then after that the baby can support itself!!! #makesnosense #prowomen #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":93,
+    "Target":"Legalization of Abortion",
+    "Tweet":"U know what isn't funny? Male politicians deciding what women should do with their body's. #SemST",
+    "Stance":"FAVOR",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":94,
+    "Target":"Legalization of Abortion",
+    "Tweet":"I was born 4 months premature... I'm perfectly fine, somehow killing babies is legal in this country. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":95,
+    "Target":"Legalization of Abortion",
+    "Tweet":"You can't kill someone cause you claim you made a mistake. If true nobody would go to jail for killing their spouse. #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":96,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@Corey_Frizzell @PEILiberalParty and most Islanders have different definitions of \"timely access\". #irony #peipoli #peivotes #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":97,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@Docjp Pressure? It's their job and they are failing miserably at keeping the promises they made.  #GOP #PJNET #Amnesty #Obamacare #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":98,
+    "Target":"Legalization of Abortion",
+    "Tweet":"I love how #liberals only accuse #conservatives of war on women when we don't want to fund #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"TARGET",
+    "Sentiment":"NEGATIVE"
+  },
+  {
+    "ID":99,
+    "Target":"Legalization of Abortion",
+    "Tweet":"Help your friend figure out how they're going to get there and where to stay if they need to spend the night #SemST",
+    "Stance":"NONE",
+    "Opinion towards":"NO ONE",
+    "Sentiment":"POSITIVE"
+  },
+  {
+    "ID":100,
+    "Target":"Legalization of Abortion",
+    "Tweet":"@JimDDaniels1 Plenty of reasons for Christians not to support Hillary. Not the least of which in my mind is her stand (w\/Dems) on #SemST",
+    "Stance":"AGAINST",
+    "Opinion towards":"OTHER",
+    "Sentiment":"NEGATIVE"
+  }
+]
