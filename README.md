@@ -79,6 +79,19 @@ dumps are already included in `artifacts/` (BERT / BERT-GNN-cat / RoBERTa / RoBE
 | RoBERTa          | —             | 37.57    |
 | RoBERTa-GNN      | gated         | 38.01    |
 
-## License / citation
+## Citation
 
-_TODO: add license and paper citation._
+If you use this code or the augmented dataset, please cite:
+
+> Gaurav Negi and Paul Buitelaar. *Semantically Enriching Investor Micro-blogs for
+> Opinion-Aware Emotion Analysis: A Practical Approach.* arXiv:2605.03092, 2026.
+
+```bibtex
+@article{negi2026semantically,
+  title   = {Semantically Enriching Investor Micro-blogs for Opinion-Aware Emotion Analysis: A Practical Approach},
+  author  = {Negi, Gaurav and Buitelaar, Paul},
+  journal = {arXiv preprint arXiv:2605.03092},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2605.03092}
+}
+```
