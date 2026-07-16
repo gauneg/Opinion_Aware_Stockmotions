@@ -1,0 +1,6 @@
+torch
+torch_geometric
+transformers
+scikit-learn
+rich
+wandb

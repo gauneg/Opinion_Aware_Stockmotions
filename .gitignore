@@ -90,3 +90,15 @@ wandb/
 fin_emotions
 
 original
+
+# --- Release curation (public branch) ---
+# UOC annotation pipeline (not released)
+src/uoc/
+chat_template.jinja
+# Paper source
+opi_stocks.zip
+# Per-example dataset shards and LLM zero-shot eval outputs (not needed to train)
+datasets/generated/train/
+datasets/generated/dev/
+datasets/generated/test/
+datasets/generated/EMO_TEST/
